@@ -9,3 +9,4 @@
 ***
 
 ## Contenidos
+[Sprint 0](https://github.com/gabriela611/MovilidadEAFIT/wiki/Sprint-0)
