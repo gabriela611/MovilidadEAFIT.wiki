@@ -1,26 +1,37 @@
 # 1. Generalidades del proyecto
 ###  Descripción del problema y su solución software  
-Breve descripción del problema que intentan resolver, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada.  
+Breve descripción del problema que intentan resolver, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada.
+En la Escuela y el campus EAFIT se cuenta con un subregistro de la movilidad interna debido a la falta de gestión y recolección efectiva de información, lo que lleva a pérdida de datos, procesos adicionales de búsqueda de información y trabajo extra que complica el trabajo de los gestores de movilidad.
+Para la solución de esta problemática se propone el desarrollo de un software que permita la recopilación de distintas fuentes de información y automatice procesos tediosos y repetitivos, para permitir una mejora en la experiencia de usuario y entregar respuesta oportuna y verídica al ministerio de educación.
 
 ###  Personas y roles del proyecto  
 | Nombre                | Correo                  | Rol               |
 | ----------------------| ------------------------|-------------------|
 | Gabriela Sanabria     | gsanabriag@eafit.edu.co |                   |
-| Gabriela Martinez     |                         |                   |
-| Jaider España         |                         |                   |
-| Sebastian Aristizabal |                         |                   |
+| Gabriela Martínez     | glmartinem@eafit.edu.co |                   |
+| Jaider España         | jespanap@eafit.edu.co   |                   |
+| Samuel Aristizabal    | saristizaa@eafit.edu.co |                   |
 
 
 ###  Público objetivo y contexto  
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.  
-RECOMENDACIÓN: Elaborar un diagrama de contexto.  
+RECOMENDACIÓN: Elaborar un diagrama de contexto.
+Los principales usuarios que esperamos tener se separan en 3 distintos roles al interior del sistema: Usuario, Auxiliar y Administrador.
+En la categoría de Usuario se encuentran estudiantes, profesores, visitantes y administrativos de la universidad principalmente.
+En cuanto al rol de Auxiliar se compone de las personas gestoras de las salidas, capaces de modificar valores específicos, aceptar o rechazar estas solicitudes de salidas, y generar reportes con la información recopilada.
+Finalmente se encuentra el rol del Administrador, quien posee la capacidad de manejar todos los otros roles (edición, creación, eliminación, entre otros) y generar reportes de cada módulo (Salida de campo, Salidas empresariales, entre otras) como de todas en conjunto.
+
+DIAGRAMA DE CONTEXTO
 
 
 ###  Descripción del proceso de interacción  
 Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.  
 
 ###  Glosario de términos  
-Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.  
+Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.
+Movilidad: Se refiere a aquella persona que ingrese o se retire del campus universitario y que no pertenezca a esta misma, independiente del motivo de visita.
+Salida de Campo: Salida que realizan los estudiantes con un fin educativo a espacios como municipios, espacios urbanos o rurales.
+Salida Empresarial: Salida que realizan los estudiantes con un fin educativo a espacios empresariales o industriales.
 
 
 ##  2. Determinación de necesidades  
@@ -31,7 +42,9 @@ Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuan
 
 ### Exploración de antecedentes  
 Identifique por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto.  
-Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación versus la que se está construyendo.  
+Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación versus la que se está construyendo.
+Plataforma EPIK (vista estudiante): Esta plataforma cuenta con una vista clara y fácil de entender de cada módulo con el que puede interactuar el estudiante, importante para la generación de solicitudes.
+Aplicación Consultorio de Ciencias:
 
 ##  3. User Story Mapping y Backlog del Producto  
 ###  Story Mapping  
