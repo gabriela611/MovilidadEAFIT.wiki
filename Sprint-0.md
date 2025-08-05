@@ -12,6 +12,7 @@ Breve descripción del problema que intentan resolver, acorde a los retos plante
 
 
 | queso |
+|-------|
 |holi   |
 
 ### Público objetivo y contexto  
