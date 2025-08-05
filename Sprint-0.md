@@ -1,8 +1,8 @@
-## 1. Generalidades del proyecto
+# 1. Generalidades del proyecto
 ### Descripción del problema y su solución software  
 Breve descripción del problema que intentan resolver, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada.  
 
-### Personas y roles del proyecto  
+## Personas y roles del proyecto  
 | Nombre                | Correo                  | Rol               |
 | ----------------------| ------------------------|-------------------|
 | Gabriela Sanabria     | gsanabriag@eafit.edu.co |                   |
@@ -11,7 +11,7 @@ Breve descripción del problema que intentan resolver, acorde a los retos plante
 | Sebastian Aristizabal |                         |                   |
 
 
-### Público objetivo y contexto  
+## Público objetivo y contexto  
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.  
 RECOMENDACIÓN: Elaborar un diagrama de contexto.  
 
