@@ -5,5 +5,6 @@
 ## Weekly 2  
 <img width="818" height="486" alt="image" src="https://github.com/user-attachments/assets/78bab5f9-196b-47f0-beea-eec3086a2ef3" />  
 (insertar qué hicimos x2)  
+
 ## Weekly 3
 
