@@ -7,7 +7,7 @@ Una tabla que lista los integrantes del equipo, su correo institucional, y el ro
 
 
 ### Público objetivo y contexto  
-Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.
+Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.  
 RECOMENDACIÓN: Elaborar un diagrama de contexto.  
 
 
@@ -18,9 +18,55 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
 Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.  
 
 
-## 2. Determinación de necesidades
-## 3. User Story Mapping y Backlog del Producto
-## 4. Diseño de la Arquitectura
-## 5. Diseño de Interfaces
+## 2. Determinación de necesidades  
+### Requisitos Funcionales  
+Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales.  
+Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.  
 
+
+### Exploración de antecedentes  
+Identifique por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto.  
+Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación versus la que se está construyendo.  
+
+## 3. User Story Mapping y Backlog del Producto  
+### Story Mapping  
+Realice el Story Mapping del sistema que se va a desarrollar. Se puede realizar en páginas externas como Canva o Miro.  
+
+### Backlog  
+Diligenciar el Backlog del producto en la plataforma de gestión de proyectos, y agregar un link en la wiki. Deben ser al menos 20 historias de usuario, reunidas en épicas.  
+
+### Sprint 1 Planning  
+Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe de incluir:  
+• Lista de tareas que se deben de cumplir  
+• Criterios de aceptación  
+• Estimación de esfuerzo  
+• Responsable  
+
+
+## 4. Diseño de la Arquitectura    
+### Alcance  
+Se refiere al alcance que tendrá el MVP a desarrollar con respecto a la solución completa planteada.  
+### Dimensiones del sistema y Requisitos no funcionales  
+Descripción de tiempos esperados en el sistema, cantidad de usuarios que lo usaran, peticiones a recibir por segundo, y otras dimensiones y medidas que den claridad sobre el tamaño de los escenarios donde será usado el sistema.  
+Adicionar cualesquiera otros requisitos no funcionales a tener en cuenta, como seguridad, accesibilidad, usabilidad, etc.  
+
+### Modelado del dominio  
+Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.  
+Incluir algún diagrama que muestre cómo se relacionan estas entidades. Por ejemplo: diagrama de clases, diagrama entidad relación, diagrama de contextos acotados, etc.  
+
+### Descripción de los componentes  
+Enumerar y describir los componentes y subsistemas de la arquitectura del proyecto. Especificar las tecnologías que se van a utilizar para implementar dicho componente.  
+Un componente es una parte modular, que desempeña una función específica dentro de un sistema y puede interactuar con otros componentes a través de interfaces.  
+
+### Diagrama de componentes del sistema  
+Diagrama que muestre la solución arquitectónica del sistema.  
+
+Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios  
+
+## 5. Diseño de Interfaces  
+### Prototipo  
+Presentar un prototipo dinámico (tipo mockup-interactivo) que permita las primeras pruebas de aceptación por parte del usuario.  
+
+### Prueba de prototipo  
+Incluir una sesión con casos de pruebas iniciales para la aplicación, indicar si el usuario ha aceptado el diseño y el desarrollo.  
 
