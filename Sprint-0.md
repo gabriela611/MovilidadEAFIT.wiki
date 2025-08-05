@@ -1,10 +1,12 @@
 # 1. Generalidades del proyecto
+
 ###  Descripción del problema y su solución software  
-Breve descripción del problema que intentan resolver, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada.
+
 En la Escuela y el campus EAFIT se cuenta con un subregistro de la movilidad interna debido a la falta de gestión y recolección efectiva de información, lo que lleva a pérdida de datos, procesos adicionales de búsqueda de información y trabajo extra que complica el trabajo de los gestores de movilidad.
 Para la solución de esta problemática se propone el desarrollo de un software que permita la recopilación de distintas fuentes de información y automatice procesos tediosos y repetitivos, para permitir una mejora en la experiencia de usuario y entregar respuesta oportuna y verídica al ministerio de educación.
 
-###  Personas y roles del proyecto  
+###  Personas y roles del proyecto
+
 | Nombre                | Correo                  | Rol               |
 | ----------------------| ------------------------|-------------------|
 | Gabriela Sanabria     | gsanabriag@eafit.edu.co |                   |
@@ -30,13 +32,17 @@ DIAGRAMA DE CONTEXTO
 Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.  
 
 DIAGRAMAS DE FLUJO POR TIPO DE USUARIO
+
 Diagrama Administrador
+
 ![flujoAdmin](https://github.com/user-attachments/assets/c6d077ef-13b4-4bee-af00-1c71de4c7e3a)
 
 Diagrama Assistant
+
 ![flujoAsistente](https://github.com/user-attachments/assets/b2ec9a6e-172b-49c3-a583-56cfa505da4a)
 
 Diagrama Usuario
+
 ![flujoUser](https://github.com/user-attachments/assets/e81a3c60-6db5-4fd7-8eac-ede79373d264)
 
 
