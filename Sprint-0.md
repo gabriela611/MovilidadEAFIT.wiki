@@ -27,6 +27,9 @@ DIAGRAMA DE CONTEXTO
 ###  Descripción del proceso de interacción  
 Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.  
 
+DIAGRAMAS DE FLUJO POR TIPO DE USUARIO
+
+
 ###  Glosario de términos  
 Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.
 Movilidad: Se refiere a aquella persona que ingrese o se retire del campus universitario y que no pertenezca a esta misma, independiente del motivo de visita.
@@ -37,7 +40,28 @@ Salida Empresarial: Salida que realizan los estudiantes con un fin educativo a e
 ##  2. Determinación de necesidades  
 ###  Requisitos Funcionales  
 Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales.  
-Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.  
+Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.
+
+Para el desarrollo de la Elicitación de Requerimientos hicimos uso de los métodos de entrevistas semiestructuradas, análisis de documentos actuales y validación colaborativa. Estos los hicimos a través de reuniones presenciales y virtuales en las cuales tuvimos charlas con el cliente que permitieran la identificación de las principales funcionalidades necesarias para el proyecto.   
+
+| Actividad | Técnica Aplicada | Fecha | Participantes |
+| --- | --- | --- | --- |
+| Primera Reunión | Entrevista Semiestructurada | [24/07/2025] | Lina, Kelly, equipo |
+| Segunda Reunión | Revisión presencial de la problematica y análisis de documentos | [31/07/2025] | Lina, Kelly, equipo |
+| Tercera Reunión | Validación Colaborativa y entrevista semiestructurada | [05/08/2025] | Lina, Kelly, equipo |
+
+Evidencias:
+
+
+Los principales requisitos funcionales que identificamos fueron:
+1. Notificaciones automáticas al auxiliar o encargado del diligenciamiento de una solicitud o en caso de cambios relevantes en una solicitud ya realizada.
+2. Gestión de roles y vistas diferenciadas, donde cada rol cuenta con vistas específicas y funcionalidades acordes a su nivel de permiso.
+3. Categorías y estados de solicitudes, contando con múltiples categorías en una sola solicitud y estados definidos de "En espera", "Aceptado", "Cancelado", entre otros.
+4. Formularios inteligentes y precargados, que posean autocompletado de campos de la base de datos de la base institucional.
+5. Restricciones de edición por permisos, haciendo que ciertos campos sean solo editables por usuarios con permisos superiores (Ejemplo: costos en salidas de viaje).
+6. Privacidad de la información, haciendo que los usuarios vean únicamente su información personal y la de usuarios de rango inferior. Solo los auxiliares y administradores puedes acceder a los reportes.
+7. Reportes dinámicos y exportación, permitiendo reportes en el rango de un semestre (parcial o completo), y exportación en formato Excel.
+8. Multigestión de módulos, permitiendo varios gestores asignados a uno o más de estos.
 
 
 ### Exploración de antecedentes  
