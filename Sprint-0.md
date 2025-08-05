@@ -11,6 +11,9 @@ Breve descripción del problema que intentan resolver, acorde a los retos plante
 | Sebastian Aristizabal |                         |                   |
 
 
+| queso |
+|holi   |
+
 ### Público objetivo y contexto  
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.  
 RECOMENDACIÓN: Elaborar un diagrama de contexto.  
