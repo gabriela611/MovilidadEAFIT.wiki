@@ -23,7 +23,8 @@ Finalmente se encuentra el rol del Administrador, quien posee la capacidad de ma
 
 DIAGRAMA DE CONTEXTO
 
-![diagramita](./Assets/diagramaContexto.jpeg)
+![diagarma](https://github.com/user-attachments/assets/752d6d87-8d05-4fa0-bde2-215ee2959166)
+
 
 ###  Descripción del proceso de interacción  
 Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.  
