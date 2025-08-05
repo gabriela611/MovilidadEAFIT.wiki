@@ -30,6 +30,14 @@ DIAGRAMA DE CONTEXTO
 Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.  
 
 DIAGRAMAS DE FLUJO POR TIPO DE USUARIO
+Diagrama Administrador
+![flujoAdmin](https://github.com/user-attachments/assets/c6d077ef-13b4-4bee-af00-1c71de4c7e3a)
+
+Diagrama Assistant
+![flujoAsistente](https://github.com/user-attachments/assets/b2ec9a6e-172b-49c3-a583-56cfa505da4a)
+
+Diagrama Usuario
+![flujoUser](https://github.com/user-attachments/assets/e81a3c60-6db5-4fd7-8eac-ede79373d264)
 
 
 ###  Glosario de términos  
