@@ -3,7 +3,12 @@
 Breve descripción del problema que intentan resolver, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada.  
 
 ### Personas y roles del proyecto  
-Una tabla que lista los integrantes del equipo, su correo institucional, y el rol que desempeña.  
+| Nombre                | Correo                  | Rol               |
+| ----------------------| ------------------------|-------------------|
+| Gabriela Sanabria     | gsanabriag@eafit.edu.co |                   |
+| Gabriela Martinez     |                         |                   |
+| Jaider España         |                         |                   |
+| Sebastian Aristizabal |                         |                   |
 
 
 ### Público objetivo y contexto  
