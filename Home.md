@@ -1,9 +1,9 @@
 # MovilidadEAFIT
 ### Integrantes:
-1. [Gabriela Martinez](https://github.com/flwergg) (inserte rol)
-2. [Jaider España](https://github.com/jespanap) (inserte rol)
-3. [Samuel Aristizabal](https://github.com/SamuelAristizabal) (inserte rol)
-4. [Gabriela Sanabria](https://github.com/gabriela611) (inserte rol)
+[Gabriela Martinez](https://github.com/flwergg) (inserte rol)  
+[Jaider España](https://github.com/jespanap) (inserte rol)  
+[Samuel Aristizabal](https://github.com/SamuelAristizabal) (inserte rol)  
+[Gabriela Sanabria](https://github.com/gabriela611) (inserte rol)  
 
 
 ***
