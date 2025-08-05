@@ -3,7 +3,7 @@
 <br> (insertar qué hicimos)  
 
 ## Weekly 2  
-[IMG_20250731_113327](https://github.com/user-attachments/assets/37846361-a71f-4e15-9519-f00d9c8d13b6)
+<img width="1747" height="787" alt="image" src="https://github.com/user-attachments/assets/78bab5f9-196b-47f0-beea-eec3086a2ef3" />  
 <br> (insertar qué hicimos x2)
 ## Weekly 3
 
