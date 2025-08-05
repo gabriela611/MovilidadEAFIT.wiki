@@ -37,7 +37,7 @@ Diagrama Administrador
 
 ![flujoAdmin](https://github.com/user-attachments/assets/c6d077ef-13b4-4bee-af00-1c71de4c7e3a)
 
-Diagrama Assistant
+Diagrama Auxiliar
 
 ![flujoAsistente](https://github.com/user-attachments/assets/b2ec9a6e-172b-49c3-a583-56cfa505da4a)
 
@@ -48,9 +48,10 @@ Diagrama Usuario
 
 ###  Glosario de términos  
 Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.
-Movilidad: Se refiere a aquella persona que ingrese o se retire del campus universitario y que no pertenezca a esta misma, independiente del motivo de visita.
-Salida de Campo: Salida que realizan los estudiantes con un fin educativo a espacios como municipios, espacios urbanos o rurales.
-Salida Empresarial: Salida que realizan los estudiantes con un fin educativo a espacios empresariales o industriales.
+
+* **Movilidad:** Se refiere a aquella persona que ingrese o se retire del campus universitario y que no pertenezca a esta misma, independiente del motivo de visita.
+* **Salida de Campo:** Salida que realizan los estudiantes con un fin educativo a espacios como municipios, espacios urbanos o rurales.
+* **Salida Empresarial:** Salida que realizan los estudiantes con un fin educativo a espacios empresariales o industriales.
 
 
 ##  2. Determinación de necesidades  
@@ -83,8 +84,21 @@ Los principales requisitos funcionales que identificamos fueron:
 ### Exploración de antecedentes  
 Identifique por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto.  
 Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación versus la que se está construyendo.
-Plataforma EPIK (vista estudiante): Esta plataforma cuenta con una vista clara y fácil de entender de cada módulo con el que puede interactuar el estudiante, importante para la generación de solicitudes.
-Aplicación Consultorio de Ciencias:
+
+* **Plataforma EPIK (vista estudiante):** Esta plataforma cuenta con una vista clara y fácil de entender de cada módulo con el que puede interactuar el estudiante, importante para la generación de solicitudes.
+La aplicación de epik está principalmente orientada a procesos académicos y administrativos, mientras que la otra está hecha para procesos de movilidad.
+URL: https://servicios.eafit.edu.co/psc/EACS92PD/EMPLOYEE/SA/c/NUI_FRAMEWORK.PT_LANDINGPAGE.GBL (Para ingresar es necesario contar con una cuenta educativa)
+![epico](https://github.com/user-attachments/assets/a0ab9f1d-89ee-4f8a-b8f9-cea1cbb4c8c8)
+
+* **Página Principal Eafit:** Esta página cuenta con un fácil acceso a funciones de calidad de vida para ciertos usuarios como lo son el menú de accesibilidad o idioma, aparte de contar con métodos de búsqueda relacionados a la institución. Se diferencia debido a su acceso para el público general a diferencia del otro especializado para la movilidad de la comunidad eafitense.
+URL: https://www.eafit.edu.co/#4257225834-2344630042
+![Eafi](https://github.com/user-attachments/assets/8902a58e-9a88-4d4e-9b0f-1c075933dee6)
+
+* **PowerApps Aplicaciones:** Esta página cuenta con un menú que muestra las aplicaciones desarrolladas de forma clara y concisa. A diferencia de esta, la otra aplicación busca contar con un menú de este estilo que permita la visibilidad e interacción de aplicativos de salida, no con aplicaciones desarrolladas.
+URL: https://make.powerapps.com/environments/Default-99f7b55e-9cbe-467b-8143-919782918afb/apps (es necesario contar con una cuenta de Microsoft para acceder).
+![popowerapps](https://github.com/user-attachments/assets/639eca10-bfc3-4d31-ae5d-14c8d683bfdd)
+
+
 
 ##  3. User Story Mapping y Backlog del Producto  
 ###  Story Mapping  
