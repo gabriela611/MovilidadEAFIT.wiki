@@ -1,8 +1,8 @@
 # 1. 📂 Generalidades del proyecto
-## Descripción del problema y su solución software  
+###  Descripción del problema y su solución software  
 Breve descripción del problema que intentan resolver, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada.  
 
-## Personas y roles del proyecto  
+###  Personas y roles del proyecto  
 | Nombre                | Correo                  | Rol               |
 | ----------------------| ------------------------|-------------------|
 | Gabriela Sanabria     | gsanabriag@eafit.edu.co |                   |
@@ -11,36 +11,36 @@ Breve descripción del problema que intentan resolver, acorde a los retos plante
 | Sebastian Aristizabal |                         |                   |
 
 
-## Público objetivo y contexto  
+###  Público objetivo y contexto  
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.  
 RECOMENDACIÓN: Elaborar un diagrama de contexto.  
 
 
-## Descripción del proceso de interacción  
+###  Descripción del proceso de interacción  
 Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.  
 
-## Glosario de términos  
+###  Glosario de términos  
 Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.  
 
 
-# 2. Determinación de necesidades  
-## Requisitos Funcionales  
+##  2. Determinación de necesidades  
+###  Requisitos Funcionales  
 Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales.  
 Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.  
 
 
-## Exploración de antecedentes  
+### Exploración de antecedentes  
 Identifique por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto.  
 Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación versus la que se está construyendo.  
 
-# 3. User Story Mapping y Backlog del Producto  
-## Story Mapping  
+##  3. User Story Mapping y Backlog del Producto  
+###  Story Mapping  
 Realice el Story Mapping del sistema que se va a desarrollar. Se puede realizar en páginas externas como Canva o Miro.  
 
-## Backlog  
+###  Backlog  
 Diligenciar el Backlog del producto en la plataforma de gestión de proyectos, y agregar un link en la wiki. Deben ser al menos 20 historias de usuario, reunidas en épicas.  
 
-## Sprint 1 Planning  
+###  Sprint 1 Planning  
 Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe de incluir:  
 • Lista de tareas que se deben de cumplir  
 • Criterios de aceptación  
@@ -48,31 +48,31 @@ Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe 
 • Responsable  
 
 
-# 4. Diseño de la Arquitectura    
-## Alcance  
+##  4. Diseño de la Arquitectura    
+###  Alcance  
 Se refiere al alcance que tendrá el MVP a desarrollar con respecto a la solución completa planteada.  
 
-## Dimensiones del sistema y Requisitos no funcionales  
+###  Dimensiones del sistema y Requisitos no funcionales  
 Descripción de tiempos esperados en el sistema, cantidad de usuarios que lo usaran, peticiones a recibir por segundo, y otras dimensiones y medidas que den claridad sobre el tamaño de los escenarios donde será usado el sistema.  
 Adicionar cualesquiera otros requisitos no funcionales a tener en cuenta, como seguridad, accesibilidad, usabilidad, etc.  
 
-## Modelado del dominio  
+###  Modelado del dominio  
 Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.  
 Incluir algún diagrama que muestre cómo se relacionan estas entidades. Por ejemplo: diagrama de clases, diagrama entidad relación, diagrama de contextos acotados, etc.  
 
-## Descripción de los componentes  
+###  Descripción de los componentes  
 Enumerar y describir los componentes y subsistemas de la arquitectura del proyecto. Especificar las tecnologías que se van a utilizar para implementar dicho componente.  
 Un componente es una parte modular, que desempeña una función específica dentro de un sistema y puede interactuar con otros componentes a través de interfaces.  
 
-## Diagrama de componentes del sistema  
+###  Diagrama de componentes del sistema  
 Diagrama que muestre la solución arquitectónica del sistema.  
 
 Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios  
 
-# 5. Diseño de Interfaces  
+##  5. Diseño de Interfaces  
 ### Prototipo  
 Presentar un prototipo dinámico (tipo mockup-interactivo) que permita las primeras pruebas de aceptación por parte del usuario.  
 
-## Prueba de prototipo  
+###  Prueba de prototipo  
 Incluir una sesión con casos de pruebas iniciales para la aplicación, indicar si el usuario ha aceptado el diseño y el desarrollo.  
 
