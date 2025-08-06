@@ -241,24 +241,56 @@ Más a detalle, se especificarán la lista de tareas a cumplir, criterios de ace
 
 #  4. Diseño de la Arquitectura    
 ##  Alcance  
-Se refiere al alcance que tendrá el MVP a desarrollar con respecto a la solución completa planteada.  
+El MVP (Producto Mínimo Viable) del sistema de movilidad de EAFIT permitirá a los usuarios:
+* Registrarse y autenticarse en la plataforma.
+* Crear solicitudes de salida del campus con múltiples categorías.
+* Editar o cancelar solicitudes en estado "en espera".
+* A los auxiliares:
+  - Revisar, aceptar o rechazar solicitudes.
+  - Recibir notificaciones de nuevas solicitudes.
+  - Generar reportes.
+* A los administradores:
+  - Gestionar roles y permisos.
+  - Generar reportes consolidados.
+  - Gestionar módulos y usuarios.
+
+Este MVP se enfocará en la interacción básicas entre usuarios, auxiliares y administradores, y asegurar la integridad de datos, la trazabilidad y una experiencia amigable.
 
 ##  Dimensiones del sistema y Requisitos no funcionales  
-Descripción de tiempos esperados en el sistema, cantidad de usuarios que lo usaran, peticiones a recibir por segundo, y otras dimensiones y medidas que den claridad sobre el tamaño de los escenarios donde será usado el sistema.  
-Adicionar cualesquiera otros requisitos no funcionales a tener en cuenta, como seguridad, accesibilidad, usabilidad, etc.  
+ 
+Para el sistema se esperan en mayor o menor medida estos valores:
+Tiempo de espera: Un tiempo máximo de respuesta de 5 segundos.
+Cantidad de usuarios: Se espera alrededor de 20 solicitudes diarias con una alta variabilidad que depende de eventos o sucesos al interior o exterior del campus.
+Peticiones por segundo: En cuanto a las solicitudes de la página, un formulario estándar tiene una duración de 5 minutos por usuario, aunque se espera una baja cantidad de solicitudes por minuto.
+
+En cuanto a los requisitos no funcionales, se consideran los siguientes:
+* Seguridad:
+  - Ningún usuario puede sobrepasar las limitaciones de su rol.
+  - Ingreso único de personas ingresadas en la Escuela.
+  - Filtros de seguridad (verificación de cuentas, entre otros).
+  - El ingreso a la plataforma será solo por usuarios activos pertenecientes a la universidad.
+  - Lógica de protección ante intentos de accesos no autorizados a la base de datos.
+* Accesibilidad:
+  - Contar con la opción de cambio de idiomas (Al menos español e inglés).
+
 
 ##  Modelado del dominio  
-Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.  
-Incluir algún diagrama que muestre cómo se relacionan estas entidades. Por ejemplo: diagrama de clases, diagrama entidad relación, diagrama de contextos acotados, etc.  
+
+Las entidades que compondrán nuestro sistema se relacionarán de la siguiente manera:
+
+![DiagramaClases](https://github.com/user-attachments/assets/ee4367c8-55d7-42a2-a235-029a20a1d87d)
+
 
 ##  Descripción de los componentes  
 Enumerar y describir los componentes y subsistemas de la arquitectura del proyecto. Especificar las tecnologías que se van a utilizar para implementar dicho componente.  
 Un componente es una parte modular, que desempeña una función específica dentro de un sistema y puede interactuar con otros componentes a través de interfaces.  
 
 ##  Diagrama de componentes del sistema  
-Diagrama que muestre la solución arquitectónica del sistema.  
 
-Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios  
+Los componentes de nuestro sistema se dividen de la siguiente manera:
+
+![Diagrama de componentes](https://github.com/user-attachments/assets/af3b7269-4e8f-4d4a-8b44-3db113dc7bc4)
+
 
 ---
 
