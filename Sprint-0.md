@@ -132,7 +132,7 @@ La aplicación de epik está principalmente orientada a procesos académicos y a
 Pueden ver el tablero de Miro con más detalle [aquí](https://miro.com/welcomeonboard/VndhdVV1Y2VYbjNiNkJQelliaHFhL1RhenRhTHcwQkcrM3E1eCthZFNuSkhGK2dabHk4cUlSQUR6bUR4amJELzBYaFRlcVE2T2g0MkZTdStWKzBocjFmRmV2ckJ4aHJrc3FSZEIvSFI1OEFxNlVUR3RFV2pqQzZCbjZZWlo1VjV3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=485786913091).
 
 ##  Backlog  
-Diligenciar el Backlog del producto en la plataforma de gestión de proyectos, y agregar un link en la wiki. Deben ser al menos 20 historias de usuario, reunidas en épicas.  
+[Backlog](https://github.com/users/gabriela611/projects/3)
 
 ##  Sprint 1 Planning  
 Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe de incluir:  
