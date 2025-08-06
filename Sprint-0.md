@@ -133,7 +133,7 @@ Pueden ver el tablero de Miro con más detalle [aquí](https://miro.com/welcomeo
 
 ##  Backlog  
 <img width="1338" height="645" alt="image" src="https://github.com/user-attachments/assets/9e9e28d3-f319-47b8-b4ec-81242c65e850" />
-Puede ver el backlog con la historias de usuario [aquí](https://github.com/users/gabriela611/projects/3)
+Puede ver el backlog con la historias de usuario [aquí](https://github.com/users/gabriela611/projects/3).
 
 ##  Sprint 1 Planning  
 Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe de incluir:  
