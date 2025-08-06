@@ -63,10 +63,29 @@ Para el desarrollo de la Elicitación de Requerimientos hicimos uso de los méto
 | Actividad | Técnica Aplicada | Fecha | Participantes |
 | --- | --- | --- | --- |
 | Primera Reunión | Entrevista Semiestructurada | [24/07/2025] | Lina, Kelly, equipo |
-| Segunda Reunión | Revisión presencial de la problematica y análisis de documentos | [31/07/2025] | Lina, Kelly, equipo |
+| Segunda Reunión | Revisión presencial de la problemática y análisis de documentos | [31/07/2025] | Lina, Kelly, equipo |
 | Tercera Reunión | Validación Colaborativa y entrevista semiestructurada | [05/08/2025] | Lina, Kelly, equipo |
 
 ### Evidencias:
+
+Reunión 1:
+
+![reu1](https://github.com/user-attachments/assets/d7bf9f21-8480-4725-85ca-366eaaa1f6d8)
+
+[Link a la grabación](https://teams.microsoft.com/l/meetingrecap?driveId=b%21n2_F_4lZaUmuY9C4RkZ-dIARhFbuXKhArJHAoxY8On51xmUH5517RrqH0m2zdimn&driveItemId=01GIIJAU2W255RGDBRINGY7RAT2AZZAR5C&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fkaduquem_eafit_edu_co%2FEVbXexMMMUNNj8QT0DOQR6IBffZI2sFNDmG9pEKRbtdYlg&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2Fpersonal%2Fkaduquem_eafit_edu_co%2FDocuments%2FGrabaciones%2FReporte%2520movilidad-20250724_103241-Grabaci%25C3%25B3n%2520de%2520la%2520reuni%25C3%25B3n.mp4%3Fweb%3D1&iCalUid=040000008200E00074C5B7101A82E0080000000010898849CEF7DB0100000000000000001000000093C4692AE0ABB5498DA657055F8D27B8&threadId=19%3Ameeting_NTcwMTVlOTMtZjA4Yy00ODE1LTk5ZDAtN2VjNjM4MWU3MDVi%40thread.v2&organizerId=89d6e2bc-2001-4bd1-b241-1c4c3d24d6b8&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=f0d9c98c-0d05-4cab-b007-4a7e5be7bdcb&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapCore)
+
+
+Reunión 2:
+
+![evidenciaReu2-1](https://github.com/user-attachments/assets/91005270-d3c0-4c65-b0bb-bdebca91576b)
+
+
+![evidenciaReu2-2](https://github.com/user-attachments/assets/d22f4334-2193-4c9b-9bf9-99ffb3839dc6)
+
+
+Reunión 3:
+
+![pupupu3](https://github.com/user-attachments/assets/1ec499ac-08c2-4094-bd7c-9af84e09f49b)
 
 
 Los principales requisitos funcionales que identificamos fueron:
@@ -106,6 +125,9 @@ La aplicación de epik está principalmente orientada a procesos académicos y a
 #  3. User Story Mapping y Backlog del Producto  
 
 ##  Story Mapping  
+
+![mamapa](https://github.com/user-attachments/assets/4fb740fb-c0fa-464c-8038-9ec576a49b1e)
+
 
 Pueden ver el tablero de Miro con más detalle [aquí](https://miro.com/welcomeonboard/VndhdVV1Y2VYbjNiNkJQelliaHFhL1RhenRhTHcwQkcrM3E1eCthZFNuSkhGK2dabHk4cUlSQUR6bUR4amJELzBYaFRlcVE2T2g0MkZTdStWKzBocjFmRmV2ckJ4aHJrc3FSZEIvSFI1OEFxNlVUR3RFV2pqQzZCbjZZWlo1VjV3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=485786913091).
 
