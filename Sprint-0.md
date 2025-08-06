@@ -285,6 +285,21 @@ Las entidades que compondrán nuestro sistema se relacionarán de la siguiente m
 Enumerar y describir los componentes y subsistemas de la arquitectura del proyecto. Especificar las tecnologías que se van a utilizar para implementar dicho componente.  
 Un componente es una parte modular, que desempeña una función específica dentro de un sistema y puede interactuar con otros componentes a través de interfaces.  
 
+El desarrollo de la solución se basa en Excel (donde están alojados los datos de movilidad) y PowerApps (por requerimiento exclusivo y porque ha funcionado bien para otras apps en la universidad). 
+
+En cuanto a arquitectura, lo más cercano sería un modelo MVC simplificado:
+- Vista: Las pantallas/interfaz en PowerApps (no Power Automate)
+- Modelo: Los datos en Excel
+- Controlador: Las fórmulas y lógica dentro de PowerApps
+
+Se hace necesario en nuestro proyecto la automatización de procesos para el manejo de un alto volumen de datos. Para esto nuestra solución sería:
+1. Mantener Excel como fuente de datos (ya está implementado).
+2. Usar PowerApps para la interfaz y lógica básica.
+3. Implementar Power Automate para:
+   - Manejar los registros masivos
+   - Automatizar procesos repetitivos
+   - Evitar cuellos de botella por el alto flujo de datos
+
 ##  Diagrama de componentes del sistema  
 
 Los componentes de nuestro sistema se dividen de la siguiente manera:
