@@ -88,7 +88,8 @@ Reunión 3:
 ![pupupu3](https://github.com/user-attachments/assets/1ec499ac-08c2-4094-bd7c-9af84e09f49b)
 
 
-Los principales requisitos funcionales que identificamos fueron:
+**Los principales requisitos funcionales que identificamos fueron:**
+
 1. Notificaciones automáticas al auxiliar o encargado del diligenciamiento de una solicitud o en caso de cambios relevantes en una solicitud ya realizada.
 2. Gestión de roles y vistas diferenciadas, donde cada rol cuenta con vistas específicas y funcionalidades acordes a su nivel de permiso.
 3. Categorías y estados de solicitudes, contando con múltiples categorías en una sola solicitud y estados definidos de "En espera", "Aceptado", "Cancelado", entre otros.
@@ -102,13 +103,13 @@ Los principales requisitos funcionales que identificamos fueron:
 ## Exploración de antecedentes 
 
 1. **Plataforma EPIK (vista estudiante):** Esta plataforma cuenta con una vista clara y fácil de entender de cada módulo con el que puede interactuar el estudiante, importante para la generación de solicitudes.
-La aplicación de epik está principalmente orientada a procesos académicos y administrativos, mientras que la otra está hecha para procesos de movilidad.
+La aplicación de Epik está principalmente orientada a procesos académicos y administrativos, mientras que la otra está hecha para procesos de movilidad.
 
 *URL:* [Epik](https://servicios.eafit.edu.co/psc/EACS92PD/EMPLOYEE/SA/c/NUI_FRAMEWORK.PT_LANDINGPAGE.GBL) (Para ingresar es necesario contar con una cuenta educativa)
 
 ![epico](https://github.com/user-attachments/assets/a0ab9f1d-89ee-4f8a-b8f9-cea1cbb4c8c8)
 
-2. **Página Principal Eafit:** Esta página cuenta con un fácil acceso a funciones de calidad de vida para ciertos usuarios como lo son el menú de accesibilidad o idioma, aparte de contar con métodos de búsqueda relacionados a la institución. Se diferencia debido a su acceso para el público general a diferencia del otro especializado para la movilidad de la comunidad eafitense.
+2. **Página Principal EAFIT:** Esta página cuenta con un fácil acceso a funciones de calidad de vida para ciertos usuarios como lo son el menú de accesibilidad o idioma, aparte de contar con métodos de búsqueda relacionados a la institución. Se diferencia debido a su acceso para el público general a diferencia del otro especializado para la movilidad de la comunidad eafitense.
 
 *URL:* [Página Principal Eafit](https://www.eafit.edu.co/#4257225834-2344630042)
 
@@ -132,15 +133,12 @@ La aplicación de epik está principalmente orientada a procesos académicos y a
 Pueden ver el tablero de Miro con más detalle [aquí](https://miro.com/welcomeonboard/VndhdVV1Y2VYbjNiNkJQelliaHFhL1RhenRhTHcwQkcrM3E1eCthZFNuSkhGK2dabHk4cUlSQUR6bUR4amJELzBYaFRlcVE2T2g0MkZTdStWKzBocjFmRmV2ckJ4aHJrc3FSZEIvSFI1OEFxNlVUR3RFV2pqQzZCbjZZWlo1VjV3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=485786913091).
 
 ##  Backlog  
-<img width="1338" height="645" alt="image" src="https://github.com/user-attachments/assets/9e9e28d3-f319-47b8-b4ec-81242c65e850" />
-[backlog](https://github.com/users/gabriela611/projects/3)
+
+![bacologo](https://github.com/user-attachments/assets/9e9e28d3-f319-47b8-b4ec-81242c65e850)
+
+Link del [backlog](https://github.com/users/gabriela611/projects/3).
 
 ##  Sprint 1 Planning  
-Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe de incluir:  
-• Lista de tareas que se deben de cumplir  
-• Criterios de aceptación  
-• Estimación de esfuerzo  
-• Responsable 
 
 Para el sprint 1 se espera contar con un MVP funcional que permita a los usuarios crear solicitudes de salida, gestionarlas y notificar los cambios más importantes a los actores involucrados.
 
@@ -156,86 +154,86 @@ Para el sprint 1 se espera contar con un MVP funcional que permita a los usuario
 
 Más a detalle, se especificarán la lista de tareas a cumplir, criterios de aceptación, estimación de esfuerzo y responsable de cada una.
 
-Historia H3
+**Historia H3**
 * Tareas:
-- Diseñar el campo de selección múltiple en el formulario.
-- Actualizar modelo de datos para permitir múltiples categorías.
-- Validar entrada y guardar en la base de datos.
+  - Diseñar el campo de selección múltiple en el formulario.
+  - Actualizar modelo de datos para permitir múltiples categorías.
+  - Validar entrada y guardar en la base de datos.
 * Criterios de Aceptación:
-- El usuario puede seleccionar más de una categoría
-- Las categorías quedan asociadas correctamente a la solicitud.
-- Se refleja en la visualización de detalles de la solicitud.
+  - El usuario puede seleccionar más de una categoría
+  - Las categorías quedan asociadas correctamente a la solicitud.
+  - Se refleja en la visualización de detalles de la solicitud.
 * Esfuerzo Estimado: 3 Puntos.
 * Responsable: Gabriela Martínez.
 
-Historia H6
+**Historia H6**
 * Tareas:
-- Crear selector de estado en la vista del Auxiliar.
-- Implementar lógica de cambio de estado en backend.
-- Validar cambios según el rol del usuario.
+  - Crear selector de estado en la vista del Auxiliar.
+  - Implementar lógica de cambio de estado en backend.
+  - Validar cambios según el rol del usuario.
 * Criterios de Aceptación:
-- El Auxiliar puede cambiar el estado entre: en espera, aceptado, cancelado.
-- El cambio es persistente y visible por el usuario.
-- No se permite cambiar estado si el usuario no tiene permiso.
+  - El Auxiliar puede cambiar el estado entre: en espera, aceptado, cancelado.
+  - El cambio es persistente y visible por el usuario.
+  - No se permite cambiar estado si el usuario no tiene permiso.
 * Esfuerzo Estimado: 5 Puntos.
 * Responsable: Jaider España.
 
-Historia H7
+**Historia H7**
 * Tareas:
-- Implementar aviso o evento al enviar una solicitud.
-- Definir el método de alerta (Correo, mensaje interno, notificación del sistema).
-- Asociar la notificación al Auxiliar responsable del módulo.
+  - Implementar aviso o evento al enviar una solicitud.
+  - Definir el método de alerta (Correo, mensaje interno, notificación del sistema).
+  - Asociar la notificación al Auxiliar responsable del módulo.
 * Criterios de Aceptación:
-- El Auxiliar recibe una notificación inmediata cuando un usuario envía una solicitud.
-- Se indica correctamente el nombre del usuario y módulo de la solicitud.
+  - El Auxiliar recibe una notificación inmediata cuando un usuario envía una solicitud.
+  - Se indica correctamente el nombre del usuario y módulo de la solicitud.
 * Esfuerzo Estimado: 3 Puntos.
 * Responsable: Samuel Aristizábal.
 
-Historia H8
+**Historia H8**
 * Tareas:
-- Conectar con la base de datos institucional.
-- Configurar autocompletado en campos como: correo, jefe directo, dependencia.
-- Validar funcionamiento en distintos roles.
+  - Conectar con la base de datos institucional.
+  - Configurar autocompletado en campos como: correo, jefe directo, dependencia.
+  - Validar funcionamiento en distintos roles.
 * Criterios de Aceptación:
-- Los campos se rellenan automáticamente según el usuario logueado.
-- El usuario puede editar los campos de ser necesario.
-Esfuerzo Estimado: 5 Puntos.
-Responsable: Gabriela Sanabria.
+  - Los campos se rellenan automáticamente según el usuario logueado.
+  - El usuario puede editar los campos de ser necesario.
+* Esfuerzo Estimado: 5 Puntos.
+* Responsable: Gabriela Sanabria.
 
-Historia H9
+**Historia H9**
 * Tareas:
-- Crear vista de edición de solicitud.
-- Validar que solo se pueda editar si aún no ha sido aprobada.
-- Implementar lógica de actualización de campos.
+  - Crear vista de edición de solicitud.
+  - Validar que solo se pueda editar si aún no ha sido aprobada.
+  - Implementar lógica de actualización de campos.
 * Criterios de Aceptación:
-- El usuario puede editar una solicitud que está en espera.
-- Los cambios se guardan correctamente.
-- Se registra en el historial de la solicitud.
+  - El usuario puede editar una solicitud que está en espera.
+  - Los cambios se guardan correctamente.
+  - Se registra en el historial de la solicitud.
 * Esfuerzo Estimado: 3 Puntos.
 * Responsable: Gabriela Martínez.
 
-Historia H16
+**Historia H16**
 * Tareas:
-- Agregar botón de "Cancelar solicitud" en la vista de solicitudes enviadas.
-- Validar que solo esté habilitado si la solicitud está en estado "En espera".
-- Implementar lógica de cancelación en backend (cambiar estado a "Cancelado").
-- Notificar al Auxiliar encargado de la cancelación de la solicitud.
+  - Agregar botón de "Cancelar solicitud" en la vista de solicitudes enviadas.
+  - Validar que solo esté habilitado si la solicitud está en estado "En espera".
+  - Implementar lógica de cancelación en backend (cambiar estado a "Cancelado").
+  - Notificar al Auxiliar encargado de la cancelación de la solicitud.
 * Criterios de Aceptación:
-- El botón de cancelar aparece solo cuando la solicitud está "En espera".
-- Al cancelar, el estado cambia correctamente y se guarda en la base de datos.
-- El Auxiliar es notificado de la cancelación.
-- El usuario no puede modificar ni volver a activar la solicitud cancelada.
+  - El botón de cancelar aparece solo cuando la solicitud está "En espera".
+  - Al cancelar, el estado cambia correctamente y se guarda en la base de datos.
+  - El Auxiliar es notificado de la cancelación.
+  - El usuario no puede modificar ni volver a activar la solicitud cancelada.
 * Esfuerzo Estimado: 3 Puntos.
 * Responsable: Samuel Aristizabal.
 
-Historia H18
+**Historia H18**
 * Tareas:
-- Detectar cambio de estado en la solicitud.
-- Enviar notificación al usuario involucrado.
-- Mostrar mensaje con el nuevo estado y observaciones si las hay.
+  - Detectar cambio de estado en la solicitud.
+  - Enviar notificación al usuario involucrado.
+  - Mostrar mensaje con el nuevo estado y observaciones si las hay.
 * Criterios de Aceptación:
-- El usuario recibe una notificación clara al cambiar el estado de su solicitud.
-- Se indica el estado final (Aprobado o Rechazado).
+  - El usuario recibe una notificación clara al cambiar el estado de su solicitud.
+  - Se indica el estado final (Aprobado o Rechazado).
 * Esfuerzo Estimado: 3 Puntos.
 * Responsable: Jaider España.
 
@@ -266,7 +264,7 @@ Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos 
 
 #  5. Diseño de Interfaces  
 ## Prototipo  
-[Prototipo dinámico](https://www.figma.com/proto/tgte524iFfvUGdqKa3wgoT/Untitled?node-id=19-210&p=f&t=PgHL7ATmTUsoq7hW-1&scaling=contain&content-scaling=fixed&page-id=19%3A208) realizado en Figma, aprobado por el product owner. 
+[Prototipo dinámico](https://www.figma.com/proto/tgte524iFfvUGdqKa3wgoT/Untitled?node-id=19-210&p=f&t=PgHL7ATmTUsoq7hW-1&scaling=contain&content-scaling=fixed&page-id=19%3A208) realizado en Figma, aprobado por el Product Owner. 
 
 ##  Prueba de prototipo  
 Incluir una sesión con casos de pruebas iniciales para la aplicación, indicar si el usuario ha aceptado el diseño y el desarrollo.  
