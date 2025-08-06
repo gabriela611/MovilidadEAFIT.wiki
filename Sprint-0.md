@@ -132,7 +132,8 @@ La aplicación de epik está principalmente orientada a procesos académicos y a
 Pueden ver el tablero de Miro con más detalle [aquí](https://miro.com/welcomeonboard/VndhdVV1Y2VYbjNiNkJQelliaHFhL1RhenRhTHcwQkcrM3E1eCthZFNuSkhGK2dabHk4cUlSQUR6bUR4amJELzBYaFRlcVE2T2g0MkZTdStWKzBocjFmRmV2ckJ4aHJrc3FSZEIvSFI1OEFxNlVUR3RFV2pqQzZCbjZZWlo1VjV3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=485786913091).
 
 ##  Backlog  
-[Backlog](https://github.com/users/gabriela611/projects/3)
+<img width="1338" height="645" alt="image" src="https://github.com/user-attachments/assets/9e9e28d3-f319-47b8-b4ec-81242c65e850" />
+Puede ver el backlog con la historias de usuario [aquí](https://github.com/users/gabriela611/projects/3)
 
 ##  Sprint 1 Planning  
 Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe de incluir:  
@@ -265,7 +266,7 @@ Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos 
 
 #  5. Diseño de Interfaces  
 ## Prototipo  
-[Prototipo dinámico](https://www.figma.com/proto/tgte524iFfvUGdqKa3wgoT/Untitled?node-id=19-210&p=f&t=PgHL7ATmTUsoq7hW-1&scaling=contain&content-scaling=fixed&page-id=19%3A208) (tipo mockup-interactivo) que permite las primeras pruebas de aceptación por parte del usuario.  
+[Prototipo dinámico](https://www.figma.com/proto/tgte524iFfvUGdqKa3wgoT/Untitled?node-id=19-210&p=f&t=PgHL7ATmTUsoq7hW-1&scaling=contain&content-scaling=fixed&page-id=19%3A208) realizado en Figma, aprobado por el product owner. 
 
 ##  Prueba de prototipo  
 Incluir una sesión con casos de pruebas iniciales para la aplicación, indicar si el usuario ha aceptado el diseño y el desarrollo.  
