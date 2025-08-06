@@ -139,7 +139,104 @@ Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe 
 • Lista de tareas que se deben de cumplir  
 • Criterios de aceptación  
 • Estimación de esfuerzo  
-• Responsable  
+• Responsable 
+
+Para el sprint 1 se espera contar con un MVP funcional que permita a los usuarios crear solicitudes de salida, gestionarlas y notificar los cambios más importantes a los actores involucrados.
+
+| ID                    | Historia de Usuario     | Responsable       |
+| ----------------------| ------------------------|-------------------|
+|H3| Como usuario, quiero poder seleccionar múltiples categorías en una sola solicitud, para describir mejor el motivo de mi salida.| Gabriela Martínez |
+| H6| Como gestor, quiero cambiar el estado de una solicitud (en espera, aceptado, cancelado), para organizar su proceso de aprobación.| Jaider España |
+| H7| Como auxiliar, quiero recibir una alerta cada vez que un usuario envíe una solicitud, para actuar de forma oportuna.| Samuel Aristizabal |
+| H8| Como usuario, quiero que algunos campos como se completen automáticamente, para ahorrar tiempo y evitar errores. |Gabriela Sanabria |
+| H9|Como usuario, quiero tener la opción de modificar una solicitud ya enviada, en caso de que necesite corregir algo.| Gabriela Martínez|
+| H16| Como usuario, quiero poder cancelar una solicitud de salida antes de que sea aprobada, para evitar que la procesen por error.| Jaider España|
+| H18| Como usuario, quiero recibir una notificación cuando mi solicitud haya sido aprobada o rechazada, para saber el estado de mi solicitud.| Samuel Aristizabal |
+
+Más a detalle, se especificarán la lista de tareas a cumplir, criterios de aceptación, estimación de esfuerzo y responsable de cada una.
+
+Historia H3
+* Tareas:
+- Diseñar el campo de selección múltiple en el formulario.
+- Actualizar modelo de datos para permitir múltiples categorías.
+- Validar entrada y guardar en la base de datos.
+* Criterios de Aceptación:
+- El usuario puede seleccionar más de una categoría
+- Las categorías quedan asociadas correctamente a la solicitud.
+- Se refleja en la visualización de detalles de la solicitud.
+* Esfuerzo Estimado: 3 Puntos.
+* Responsable: Gabriela Martínez.
+
+Historia H6
+* Tareas:
+- Crear selector de estado en la vista del Auxiliar.
+- Implementar lógica de cambio de estado en backend.
+- Validar cambios según el rol del usuario.
+* Criterios de Aceptación:
+- El Auxiliar puede cambiar el estado entre: en espera, aceptado, cancelado.
+- El cambio es persistente y visible por el usuario.
+- No se permite cambiar estado si el usuario no tiene permiso.
+* Esfuerzo Estimado: 5 Puntos.
+* Responsable: Jaider España.
+
+Historia H7
+* Tareas:
+- Implementar aviso o evento al enviar una solicitud.
+- Definir el método de alerta (Correo, mensaje interno, notificación del sistema).
+- Asociar la notificación al Auxiliar responsable del módulo.
+* Criterios de Aceptación:
+- El Auxiliar recibe una notificación inmediata cuando un usuario envía una solicitud.
+- Se indica correctamente el nombre del usuario y módulo de la solicitud.
+* Esfuerzo Estimado: 3 Puntos.
+* Responsable: Samuel Aristizábal.
+
+Historia H8
+* Tareas:
+- Conectar con la base de datos institucional.
+- Configurar autocompletado en campos como: correo, jefe directo, dependencia.
+- Validar funcionamiento en distintos roles.
+* Criterios de Aceptación:
+- Los campos se rellenan automáticamente según el usuario logueado.
+- El usuario puede editar los campos de ser necesario.
+Esfuerzo Estimado: 5 Puntos.
+Responsable: Gabriela Sanabria.
+
+Historia H9
+* Tareas:
+- Crear vista de edición de solicitud.
+- Validar que solo se pueda editar si aún no ha sido aprobada.
+- Implementar lógica de actualización de campos.
+* Criterios de Aceptación:
+- El usuario puede editar una solicitud que está en espera.
+- Los cambios se guardan correctamente.
+- Se registra en el historial de la solicitud.
+* Esfuerzo Estimado: 3 Puntos.
+* Responsable: Gabriela Martínez.
+
+Historia H16
+* Tareas:
+- Agregar botón de "Cancelar solicitud" en la vista de solicitudes enviadas.
+- Validar que solo esté habilitado si la solicitud está en estado "En espera".
+- Implementar lógica de cancelación en backend (cambiar estado a "Cancelado").
+- Notificar al Auxiliar encargado de la cancelación de la solicitud.
+* Criterios de Aceptación:
+- El botón de cancelar aparece solo cuando la solicitud está "En espera".
+- Al cancelar, el estado cambia correctamente y se guarda en la base de datos.
+- El Auxiliar es notificado de la cancelación.
+- El usuario no puede modificar ni volver a activar la solicitud cancelada.
+* Esfuerzo Estimado: 3 Puntos.
+* Responsable: Samuel Aristizabal.
+
+Historia H18
+* Tareas:
+- Detectar cambio de estado en la solicitud.
+- Enviar notificación al usuario involucrado.
+- Mostrar mensaje con el nuevo estado y observaciones si las hay.
+* Criterios de Aceptación:
+- El usuario recibe una notificación clara al cambiar el estado de su solicitud.
+- Se indica el estado final (Aprobado o Rechazado).
+* Esfuerzo Estimado: 3 Puntos.
+* Responsable: Jaider España.
 
 ---
 
