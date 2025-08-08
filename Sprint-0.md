@@ -276,7 +276,7 @@ Regarding non-functional requirements, the following are considered:
 
 The entities that will compose our system will be related as follows:
 
-![DiagramaClases](assets/class_diagram.jpg)
+![DiagramaClases](https://github.com/gabriela611/MovilidadEAFIT/blob/697aaeb62239c50cb74d6260f9b27bdf7b9ad94f/assets/class_diagram.jpg)
 
 ##  Component Description  
 
