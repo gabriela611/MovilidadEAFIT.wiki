@@ -236,7 +236,7 @@ More details will include the list of tasks to be completed, acceptance criteria
 
 ---
 
-#  4. Diseño de la Arquitectura
+#  4. Architecture Design
    
 ##  Scope
 
