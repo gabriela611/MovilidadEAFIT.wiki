@@ -299,7 +299,7 @@ Our project requires process automation to handle a high volume of data. For thi
 
 The components of our system are divided as follows:
 
-![Diagrama de componentes](https://github.com/user-attachments/assets/af3b7269-4e8f-4d4a-8b44-3db113dc7bc4)
+![Diagrama de componentes](https://github.com/gabriela611/MovilidadEAFIT/blob/5fc0b8b017ca057a3af3462d496278d502b24db8/assets/component_diagram.jpg)
 
 
 ---
