@@ -276,7 +276,7 @@ Regarding non-functional requirements, the following are considered:
 
 The entities that will compose our system will be related as follows:
 
-![DiagramaClases](https://github.com/user-attachments/assets/class_diagram.jpg)
+![DiagramaClases](assets/class_diagram.jpg)
 
 ##  Component Description  
 
