@@ -75,7 +75,7 @@ realistas?
 ### Hitos Clave  
 • Importancia y coherencia de los hitos establecidos.  
 • ¿Son medibles y alcanzables?  
-Recursos Necesarios  
+### Recursos Necesarios  
 • Identificación clara de recursos necesarios.  
 • ¿Se justifica adecuadamente cada recurso?  
 
