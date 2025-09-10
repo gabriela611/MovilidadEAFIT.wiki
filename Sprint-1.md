@@ -34,30 +34,23 @@ Algunas historias de usuario relacionadas con notificaciones, edición y cancela
 
 ### Casos de pruebas  
 
-Las historias de usuario (HU) del Sprint 1 cuentan con criterios de aceptación y casos de prueba funcional asociados en la herramienta de gestión de proyectos.
+# Diseño de casos de Pruebas Funcionales
 
-- Cada caso de prueba está vinculado a los criterios de aceptación definidos.
-  
-- Los criterios siguen la redacción recomendada:
-  
-  > “Dada la situación X, cuando ocurre el evento Y, entonces debe suceder Z”.
-  
-- Los casos de prueba se diseñaron para validar las funcionalidades del MVP, asegurando que responden directamente a los requisitos y no a escenarios arbitrarios.
+## Casos de pruebas (CP)
+
+Los casos de prueba del Sprint 1 se derivaron directamente de las **historias de usuario** priorizadas en el backlog. 
+Aunque no se documentaron formalmente en una herramienta de gestión de pruebas, se validaron manualmente en la aplicación desarrollada en **PowerApps**, asegurando que las funcionalidades implementadas cumplieran con los criterios de aceptación definidos.
 
 ### Ejecución de pruebas y errores
 
-- Se ejecutaron pruebas funcionales sobre las HU implementadas en el MVP.
-  
-- La evidencia incluye capturas de pantalla y registros de ejecución.
-  
-- No se encontraron errores críticos durante la validación; los errores menores identificados fueron documentados y corregidos en el mismo Sprint.
-  
-- Los reportes de errores se gestionaron como **bugs** en el repositorio de GitHub y mantienen su trazabilidad hacia la HU correspondiente.
+- Las pruebas se realizaron manualmente, verificando el comportamiento esperado de cada historia de usuario.
+- La evidencia consistió en la ejecución directa en la aplicación y capturas de pantalla.
+- No se registraron reportes de errores en GitHub. Los ajustes menores detectados se resolvieron inmediatamente durante el desarrollo en PowerApps.
 
-### Conexión HU – CP – Errores
+### Conexión HU – CP – Resultados esperados
 
-Se garantiza trazabilidad entre las **historias de usuario**, los **casos de prueba** y los **errores reportados**. 
-Esto asegura que los CP estén alineados con los requisitos funcionales y que cualquier bug tenga referencia directa al criterio de aceptación que lo originó.  
+Existe trazabilidad entre las **historias de usuario** y los **casos de prueba** ejecutados. 
+Esto asegura que cada HU tiene al menos un CP asociado y que los resultados observados corresponden a los requisitos funcionales definidos en el backlog.
 
 # Calidad del Software
 
@@ -67,35 +60,27 @@ El proyecto sigue las [Power Apps Canvas App Coding Standards and Guidelines](ht
 
 ### Reglas definidas
 
-- **Pantallas (Screens):** PascalCase + sufijo `Screen`
+- **Pantallas (Screens):** PascalCase + sufijo `Screen` 
+  Ejemplo: `HomeUserScreen`, `FormProfesorVisitanteScreen`.
   
-  - Ejemplo: `HomeUserScreen`, `FormProfesorVisitanteScreen`.
 - **Controles (Controls):** Prefijo según tipo + PascalCase descriptivo
   
   - Botones → `btnAccion` → `btnEnviarSolicitud`, `btnCancelar`.
-    
   - Iconos → `icoAccion` → `icoVolver`, `icoMasOpciones`.
-    
   - Etiquetas → `lblDescripcion` → `lblTituloPrincipal`.
-    
   - Formularios → `frmEntidad` → `frmProfesorVisitante`.
-    
   - DataCards → `dcrCampo` → `dcrCorreo`, `dcrCelular`.
-    
   - Rectángulos → `rectDescripcion` → `rectVerMas`, `rectSalida`.
-    
 - **Variables:** camelCase con prefijo según alcance
   
   - Local (`UpdateContext`) → `locVariable`.
-    
   - Global (`Set`) → `gblVariable`.
-    
 - **Colecciones:** PascalCase + sufijo `Collection`
+  Ejemplo: `SolicitudesCollection`, `UsuariosCollection`.
   
-  - Ejemplo: `SolicitudesCollection`, `UsuariosCollection`.
-- **Funciones personalizadas:** PascalCase descriptivo
+- **Funciones personalizadas:** PascalCase descriptivo 
+  Ejemplo: `ValidateUserPermissions()`, `SendNotificationAlert()`.
   
-  - Ejemplo: `ValidateUserPermissions()`, `SendNotificationAlert()`.
 
 ### Estado actual de la aplicación
 
@@ -117,34 +102,21 @@ Se identificaron algunos objetos que aún no cumplen con el estándar y se ajust
 
 > El plan de acción consiste en aplicar este estándar en todos los objetos durante los siguientes sprints, asegurando **consistencia completa** en la nomenclatura.
 
----
-
 ## Análisis estático de código
 
-Se utiliza la herramienta nativa de **PowerApps App Checker**, que permite identificar problemas de rendimiento, accesibilidad y cumplimiento de buenas prácticas.
+El equipo no utilizó de manera formal herramientas de análisis estático durante el Sprint 1. 
+La validación de calidad se realizó principalmente a través de **pruebas manuales dentro de PowerApps**.
 
-- **Configuración aplicada:**
+- **Limitaciones:**
   
-  - Análisis automático habilitado antes de cada publicación.
-    
-  - Nivel de verificación: Estricto.
-    
-  - Validación de accesibilidad activada.
-    
-  - Alertas de rendimiento configuradas.
-    
-- **Aspectos verificados por App Checker:**
+  - No se configuró App Checker ni otra herramienta automática.
+  - Las validaciones se centraron en el correcto funcionamiento de las pantallas y formularios implementados.
+- **Plan de mejora:**
   
-  - Optimización de expresiones y fórmulas.
-    
-  - Validación de roles y seguridad en la app.
-    
-  - Revisión de accesibilidad en controles y pantallas.
-    
-  - Cumplimiento de estándares de diseño de PowerApps.
-    
-- **Justificación de elección:** 
-  App Checker es la herramienta oficial de Microsoft Power Platform, con integración nativa en PowerApps, lo que garantiza un análisis preciso y específico para esta tecnología.
+  - Incorporar el uso de **PowerApps App Checker** en los próximos sprints para reforzar aspectos de rendimiento, accesibilidad y buenas prácticas.
+  - Documentar la configuración aplicada y los hallazgos en la Wiki.
+
+---
 
 # Extras
 ➢ El proyecto aún no cuenta con una estrategia de *branching* en GitHub, dado que el desarrollo se concentró en PowerApps y el repositorio se empleó únicamente como medio de almacenamiento y respaldo de los archivos de la aplicación.
