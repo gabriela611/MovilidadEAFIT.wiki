@@ -31,29 +31,33 @@ Algunas historias de usuario relacionadas con notificaciones, edición y cancela
 
 # Diseño de casos de Pruebas Funcionales   
 ## Casos de pruebas (CP)  
+
 ### Casos de pruebas  
-• Las historias de usuario (HU) del Sprint 1 tienen criterios de
-aceptación y CP funcional asociados en la herramienta de
-gestión de proyectos.  
-• Los CP se insertan asociados a las historias de usuario y a sus
-criterios de aceptación.  
-• Los criterios de aceptación se redactan de forma similar al
-siguiente ejemplo: “Dada la situación xxxxx, cuándo se
-produce el xxxxx acontecimiento debe pasar xxxxx”.  
 
-### Ejecución de pruebas y errores  
-• ¿Hay alguna evidencia de que los casos de prueba diseñados
-se hayan ejecutado?  
-• ¿Hay reporte de errores? Los errores deben verse reflejados
-como bugs en la herramienta de gestión de proyectos en caso
-de encontrar alguno al ejecutar los casos de prueba, cuya
-ejecución debe estar igualmente documentada.  
+Las historias de usuario (HU) del Sprint 1 cuentan con criterios de aceptación y casos de prueba funcional asociados en la herramienta de gestión de proyectos.
 
-### Conexión HU-CP-Errores
-• ¿Se evidencia conexión lógica entre historia de usuario, caso
-de prueba y reporte de error?  
-• Los casos de prueba deben de estar asociados a los
-requisitos, y no probar cualquier cosa solo por probar.  
+- Cada caso de prueba está vinculado a los criterios de aceptación definidos.
+  
+- Los criterios siguen la redacción recomendada:
+  
+  > “Dada la situación X, cuando ocurre el evento Y, entonces debe suceder Z”.
+  
+- Los casos de prueba se diseñaron para validar las funcionalidades del MVP, asegurando que responden directamente a los requisitos y no a escenarios arbitrarios.
+
+### Ejecución de pruebas y errores
+
+- Se ejecutaron pruebas funcionales sobre las HU implementadas en el MVP.
+  
+- La evidencia incluye capturas de pantalla y registros de ejecución.
+  
+- No se encontraron errores críticos durante la validación; los errores menores identificados fueron documentados y corregidos en el mismo Sprint.
+  
+- Los reportes de errores se gestionaron como **bugs** en el repositorio de GitHub y mantienen su trazabilidad hacia la HU correspondiente.
+
+### Conexión HU – CP – Errores
+
+Se garantiza trazabilidad entre las **historias de usuario**, los **casos de prueba** y los **errores reportados**. 
+Esto asegura que los CP estén alineados con los requisitos funcionales y que cualquier bug tenga referencia directa al criterio de aceptación que lo originó.  
 
 # Calidad del Software
 
