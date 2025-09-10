@@ -1,117 +1,116 @@
-# Primera versión del Plan de Negocio  
-## 1. Resumen Ejecutivo  
-### Descripción del Negocio  
-La solución consiste en una plataforma digital desarrollada en el ecosistema de Microsoft 365 (PowerApps, SharePoint), enfocada en gestionar la movilidad y asistencia de los empleados en instituciones educativas y grandes corporaciones. Permite la recepción de información, generación de reportes y gestión de solicitudes de salida en un entorno centralizado y de fácil uso.  
-La propuesta de valor se centra en la agrupación de diversas fuentes de información en un solo espacio, con escalabilidad, adaptabilidad y sin costo adicional para los usuarios.   
+# First Version of the Business Plan  
+## 1. Executive Summary  
+### Business Description  
+The solution consists of a digital platform developed within the Microsoft 365 ecosystem (PowerApps, SharePoint), focused on managing employee mobility and attendance in educational institutions and large corporations. It enables information intake, report generation, and request management in a centralized and user-friendly environment.  
+The value proposition lies in consolidating diverse information sources into a single space, with scalability, adaptability, and no additional cost for users.   
 
-### Fundadores / Equipo de Gestión  
-El equipo proviene de la Escuela de EAFIT, con experiencia en transformación digital, gestión de datos y adopción de Microsoft 365. Sus competencias se complementan en áreas técnicas  y de usuario.   
+### Founders / Management Team  
+The team originates from the EAFIT School, with experience in digital transformation, data management, and Microsoft 365 adoption. Their skills complement each other in both technical and user-oriented areas.   
 
-### Productos / Servicios  
-El producto principal es una plataforma de movilidad institucional que:  
-* Centraliza la información.  
-* Automatiza procesos de movilidad y asistencia.  
-* Ofrece reportes y formularios en tiempo real.  
-Su innovación radica en usar herramientas existentes de Microsoft 365 para adaptarlas a la realidad de movilidad organizacional, con una interfaz intuitiva y cercana a lo que ya manejan los usuarios.  
+### Products / Services  
+The main product is an institutional mobility platform that:  
+* Centralizes information.  
+* Automates mobility and attendance processes.  
+* Provides real-time reports and forms.  
+Its innovation lies in leveraging existing Microsoft 365 tools to adapt them to organizational mobility needs, with an intuitive interface familiar to users.  
 
-### Mercado Objetivo  
-Instituciones educativas que requieran control ordenado de movilidad de estudiantes y personal.  
-Corporaciones de gran escala interesadas en gestionar asistencia y salidas del personal.  
-Fortaleza: escalabilidad, costo bajo (al usar infraestructura ya existente) y facilidad de uso.  
-Debilidad: dependencia del ecosistema de Microsoft 365.  
+### Target Market  
+Educational institutions requiring structured control of student and staff mobility.  
+Large corporations interested in managing employee attendance and exit requests.  
+Strength: scalability, low cost (by using existing infrastructure), and ease of use.  
+Weakness: dependency on the Microsoft 365 ecosystem.  
 
-### Competencia   
-Existen plataformas externas de gestión de movilidad y asistencia, pero suelen implicar altos costos de implementación y capacitación. La ventaja competitiva radica en el bajo costo, facilidad de adopción y alineación con herramientas ya utilizadas por las organizaciones.   
+### Competition   
+External platforms for mobility and attendance management exist, but they often involve high implementation and training costs. The competitive advantage lies in the low cost, ease of adoption, and alignment with tools already used by organizations.   
 
-### Objetivos a Corto y Largo Plazo
-Corto plazo: perfeccionar y estandarizar la aplicación para un uso adecuado.  
-Largo plazo: implementación con la universidad EAFIT.  
-
-
-## 2. Descripción del Negocio  
-### Historia y Antecedentes
-l proyecto surge en la Escuela de EAFIT como una respuesta a la necesidad de gestionar la movilidad institucional en un entorno cada vez más digital. La consolidación de la información en una sola plataforma y la reducción de trámites manuales fueron los hitos iniciales que dieron origen a la solución.  
-
-### Misión y Visión  
-Facilitar la gestión de movilidad y asistencia en organizaciones educativas y corporativas mediante una plataforma digital integrada, eficiente y de fácil uso.  
-Convertirse en la solución líder de movilidad en EAFIT, integrando herramientas digitales existentes y generando valor a través de la eficiencia y la accesibilidad.  
-
-### Valores  
-Innovación práctica: aprovechar herramientas existentes para crear nuevas soluciones.  
-
-Simplicidad: interfaces fáciles de usar.  
-
-Transparencia: comunicación clara con clientes.  
-
-Colaboración: integración entre instituciones, usuarios y equipo desarrollador.  
+### Short- and Long-Term Goals  
+Short term: refine and standardize the application for proper use.  
+Long term: implementation with EAFIT University.  
 
 
-## 3. Análisis del Mercado  
-### Investigación de mercado  
-Las organizaciones educativas y grandes corporaciones muestran una tendencia creciente hacia la digitalización de procesos internos. La adopción de suites como Microsoft 365 ha facilitado la aceptación de soluciones basadas en estas herramientas.  
+## 2. Business Description  
+### History and Background  
+The project emerged at EAFIT School as a response to the need to manage institutional mobility in an increasingly digital environment. Consolidating information into a single platform and reducing manual processes were the initial milestones that gave rise to the solution.  
 
-### Segmentación del Mercado  
-Educación superior: universidades que requieren sistemas de control de movilidad.  
+### Mission and Vision  
+Facilitate the management of mobility and attendance in educational and corporate organizations through an integrated, efficient, and user-friendly digital platform.  
+Become the leading mobility solution at EAFIT, integrating existing digital tools and generating value through efficiency and accessibility.  
 
-Grandes empresas: corporaciones que necesitan gestionar la asistencia de miles de empleados.  
+### Values  
+Practical innovation: leverage existing tools to create new solutions.  
 
-### Clientes Objetivo  
-Directores de movilidad y bienestar en universidades.  
+Simplicity: easy-to-use interfaces.  
 
-Áreas de talento humano y administración en grandes empresas.  
+Transparency: clear communication with clients.  
 
-### Análisis de Competencia  
-Competidores: plataformas externas (ej. sistemas de control de asistencia y ERP).  
-Fortalezas de competidores: soluciones robustas, funcionalidades avanzadas.  
-Debilidades de competidores: altos costos, necesidad de personal especializado, resistencia al cambio.  
+Collaboration: integration among institutions, users, and the development team.  
 
-## 4. Producto o Servicio  
-### Descripción del Producto / Servicio  
-Plataforma desarrollada con Microsoft PowerApps y SharePoint para:  
 
-* Recepción y centralización de datos.  
+## 3. Market Analysis  
+### Market Research  
+Educational organizations and large corporations are showing a growing trend toward digitizing internal processes. The adoption of suites like Microsoft 365 has facilitated the acceptance of solutions based on these tools.  
 
-* Formularios de movilidad y asistencia.  
+### Market Segmentation  
+Higher education: universities requiring mobility control systems.  
 
-* Generación de reportes automáticos.  
+Large enterprises: corporations needing to manage the attendance of thousands of employees.  
 
-* Comunicación directa con usuarios.  
+### Target Customers  
+University mobility and welfare directors.  
 
-### Propuesta de Valor  
-Uso de un ecosistema ya conocido por los clientes (Microsoft 365).  
+Human resources and administration departments in large corporations.  
 
-Escalabilidad y adaptabilidad.  
+### Competition Analysis  
+Competitors: external platforms (e.g., attendance control systems and ERPs).  
+Competitor strengths: robust solutions, advanced functionalities.  
+Competitor weaknesses: high costs, need for specialized staff, resistance to change.  
 
-Sin costo adicional para la institución (más allá de su suscripción a Microsoft 365).  
+## 4. Product or Service  
+### Product / Service Description  
+Platform developed with Microsoft PowerApps and SharePoint for:  
 
-### Ciclo de Vida del Producto  
-Introducción: pruebas piloto con el equipo de movilidad.  
+* Data intake and centralization.  
 
-Crecimiento: expansión a otros departamentos internos.  
+* Mobility and attendance forms.  
 
-Madurez: integración con analítica avanzada y BI.  
+* Automatic report generation.  
 
-Renovación: nuevas funcionalidades, fácil modifciación y extensión para los usuarios.  
+* Direct communication with users.  
 
-## 5. Implementación  
-### Cronograma
-Cronograma (referencial)
+### Value Proposition  
+Use of an ecosystem already familiar to clients (Microsoft 365).  
 
-Sprint 1: desarrollo inicial y pruebas internas.  
+Scalability and adaptability.  
 
-Sprint 2: piloto en universidad (EAFIT).  
+No additional cost for the institution (beyond its Microsoft 365 subscription).  
 
-Sprint 3: ajustes y optimización de la plataforma.  
+### Product Life Cycle  
+Introduction: pilot tests with the mobility team.  
 
-### Hitos Clave  
-Implementación de prueba piloto.  
+Growth: expansion to other internal departments.  
 
-Validación de usabilidad por parte de usuarios finales.  
+Maturity: integration with advanced analytics and BI.  
 
-Escalamiento a cliente real.  
+Renewal: new features, easy modification, and extension for users.  
 
-### Recursos Necesarios  
-Humanos: desarrolladores PowerApps, consultores en Microsoft 365, soporte técnico.  
+## 5. Implementation  
+### Timeline  
+Reference timeline  
 
-Tecnológicos: licencias Microsoft 365, acceso a bases de datos, servidores de respaldo.  
+Sprint 1: initial development and internal testing.  
 
+Sprint 2: university pilot (EAFIT).  
+
+Sprint 3: platform adjustments and optimization.  
+
+### Key Milestones  
+Pilot implementation.  
+
+Usability validation by end users.  
+
+Scaling to a real client.  
+
+### Required Resources  
+Human: PowerApps developers, Microsoft 365 consultants, technical support.  
+
+Technological: Microsoft 365 licenses, database access, backup servers.  
