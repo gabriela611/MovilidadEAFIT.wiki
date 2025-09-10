@@ -1,129 +1,120 @@
 # Sprint 1
 
-[Plan de negocio](https://github.com/gabriela611/MovilidadEAFIT/wiki/Esquema-del-plan-de-negocio)   
+[Business Plan](https://github.com/gabriela611/MovilidadEAFIT/wiki/Esquema-del-plan-de-negocio)   
 
-# Desarrollo de código  
-Entregable asociado: Un desarrollo funcional mínimo viable (MVP) que contenga las
-funcionalidades de la solución planeadas en el Sprint 1 en el repositorio.  
-## Desarrollo Sprint1  
+# Code Development  
+Associated deliverable: A minimum viable product (MVP) containing the planned solution features for Sprint 1 in the repository.  
 
-### Cumplimiento funcional  
+## Sprint 1 Development  
 
-Durante el Sprint 1 se implementaron las siguientes funcionalidades principales:
+### Functional Compliance  
 
-- **Autenticación de usuarios**, permitiendo el acceso diferenciado según el rol definido en el sistema.
-  
-- **Registro de solicitudes a través de formularios dinámicos**, que constituyen la base del flujo de movilidad.
-  
-- **Conexión con SharePoint como repositorio de datos**, sustituyendo el uso de archivos Excel y garantizando mayor seguridad y control de acceso.
+During Sprint 1, the following main features were implemented:
 
-Algunas historias de usuario relacionadas con notificaciones, edición y cancelación de solicitudes no fueron incluidas en este entregable y se priorizarán para sprints posteriores.
+- **User authentication**, enabling differentiated access according to the role defined in the system.  
+- **Request submission through dynamic forms**, which constitute the basis of the mobility workflow.  
+- **Connection with SharePoint as a data repository**, replacing Excel files and ensuring greater security and access control.  
 
-### Gestión técnica del desarrollo 
- 
-- El desarrollo se realizó íntegramente en **PowerApps**, que permitió integrar de manera nativa la autenticación institucional y la conexión con SharePoint.
-  
-- Al finalizar el sprint, los archivos correspondientes a la aplicación fueron exportados y almacenados en el repositorio de GitHub del proyecto como mecanismo de control y respaldo.
-  
-- No se aplicó una estrategia de ramas en GitHub, ya que el flujo de trabajo se concentró en PowerApps.
-  
---- 
+Some user stories related to notifications, request editing, and cancellations were not included in this deliverable and will be prioritized for upcoming sprints.  
 
-# Diseño de casos de Pruebas Funcionales   
-## Casos de pruebas (CP)  
+### Technical Development Management  
 
-### Casos de pruebas  
+- Development was carried out entirely in **PowerApps**, allowing for native integration of institutional authentication and SharePoint connection.  
+- At the end of the sprint, the corresponding application files were exported and stored in the project’s GitHub repository as a control and backup mechanism.  
+- A GitHub branching strategy was not applied, since the workflow was concentrated in PowerApps.  
 
-# Diseño de casos de Pruebas Funcionales
+---
 
-## Casos de pruebas (CP)
+# Functional Test Case Design
 
-Los casos de prueba del Sprint 1 se derivaron directamente de las **historias de usuario** priorizadas en el backlog. 
-Aunque no se documentaron formalmente en una herramienta de gestión de pruebas, se validaron manualmente en la aplicación desarrollada en **PowerApps**, asegurando que las funcionalidades implementadas cumplieran con los criterios de aceptación definidos.
+## Test Cases (TC)
 
-### Ejecución de pruebas y errores
+The test cases for Sprint 1 were directly derived from the **user stories** prioritized in the backlog.  
+Although they were not formally documented in a test management tool, they were manually validated in the **PowerApps** application, ensuring that the implemented features met the defined acceptance criteria.  
 
-- Las pruebas se realizaron manualmente, verificando el comportamiento esperado de cada historia de usuario.
-- La evidencia consistió en la ejecución directa en la aplicación y capturas de pantalla.
-- No se registraron reportes de errores en GitHub. Los ajustes menores detectados se resolvieron inmediatamente durante el desarrollo en PowerApps.
+### Test Execution and Issues  
 
-### Conexión HU – CP – Resultados esperados
+- Tests were carried out manually, verifying the expected behavior of each user story.  
+- Evidence consisted of direct execution in the application and screenshots.  
+- No error reports were logged in GitHub. Minor adjustments detected were resolved immediately during development in PowerApps.  
 
-Existe trazabilidad entre las **historias de usuario** y los **casos de prueba** ejecutados. 
-Esto asegura que cada HU tiene al menos un CP asociado y que los resultados observados corresponden a los requisitos funcionales definidos en el backlog.
+### HU – TC – Expected Results Connection  
 
-# Calidad del Software
+There is traceability between **user stories** and the **test cases** executed.  
+This ensures that each user story has at least one associated test case and that the observed results correspond to the functional requirements defined in the backlog.  
 
-## Estándares de nombramiento
+---
 
-El proyecto sigue las [Power Apps Canvas App Coding Standards and Guidelines](https://powerapps.microsoft.com/en-us/blog/powerapps-canvas-app-coding-standards-and-guidelines/), adaptadas al contexto institucional. Esto garantiza **legibilidad, mantenibilidad y consistencia** en el desarrollo.
+# Software Quality
 
-### Reglas definidas
+## Naming Standards  
 
-- **Pantallas (Screens):** PascalCase + sufijo `Screen` 
-  Ejemplo: `HomeUserScreen`, `FormProfesorVisitanteScreen`.
-  
-- **Controles (Controls):** Prefijo según tipo + PascalCase descriptivo
-  
-  - Botones → `btnAccion` → `btnEnviarSolicitud`, `btnCancelar`.
-  - Iconos → `icoAccion` → `icoVolver`, `icoMasOpciones`.
-  - Etiquetas → `lblDescripcion` → `lblTituloPrincipal`.
-  - Formularios → `frmEntidad` → `frmProfesorVisitante`.
-  - DataCards → `dcrCampo` → `dcrCorreo`, `dcrCelular`.
-  - Rectángulos → `rectDescripcion` → `rectVerMas`, `rectSalida`.
-- **Variables:** camelCase con prefijo según alcance
-  
-  - Local (`UpdateContext`) → `locVariable`.
-  - Global (`Set`) → `gblVariable`.
-- **Colecciones:** PascalCase + sufijo `Collection`
-  Ejemplo: `SolicitudesCollection`, `UsuariosCollection`.
-  
-- **Funciones personalizadas:** PascalCase descriptivo 
-  Ejemplo: `ValidateUserPermissions()`, `SendNotificationAlert()`.
-  
+The project follows the [Power Apps Canvas App Coding Standards and Guidelines](https://powerapps.microsoft.com/en-us/blog/powerapps-canvas-app-coding-standards-and-guidelines/), adapted to the institutional context. This guarantees **readability, maintainability, and consistency** in development.  
 
-### Estado actual de la aplicación
+### Defined Rules  
 
-Se identificaron algunos objetos que aún no cumplen con el estándar y se ajustarán progresivamente:
+- **Screens:** PascalCase + suffix `Screen`  
+  Example: `HomeUserScreen`, `FormProfesorVisitanteScreen`.  
 
-| Objeto actual | Propuesto |
+- **Controls:** Prefix by type + descriptive PascalCase  
+  - Buttons → `btnAction` → `btnSubmitRequest`, `btnCancel`.  
+  - Icons → `icoAction` → `icoBack`, `icoMoreOptions`.  
+  - Labels → `lblDescription` → `lblMainTitle`.  
+  - Forms → `frmEntity` → `frmVisitingProfessor`.  
+  - DataCards → `dcrField` → `dcrEmail`, `dcrPhone`.  
+  - Rectangles → `rectDescription` → `rectSeeMore`, `rectExit`.  
+
+- **Variables:** camelCase with scope prefix  
+  - Local (`UpdateContext`) → `locVariable`.  
+  - Global (`Set`) → `gblVariable`.  
+
+- **Collections:** PascalCase + suffix `Collection`  
+  Example: `RequestsCollection`, `UsersCollection`.  
+
+- **Custom functions:** Descriptive PascalCase  
+  Example: `ValidateUserPermissions()`, `SendNotificationAlert()`.  
+
+### Current State of the Application  
+
+Some objects still do not comply with the standard and will be progressively adjusted:  
+
+| Current Object | Proposed |
 | --- | --- |
 | `Home_User` | `HomeUserScreen` |
 | `estado soli` | `EstadoSoliScreen` |
 | `Form_Profesor_Visitante` | `FormProfesorVisitanteScreen` |
-| `ButtonCanvas1` | `btnEnviarSolicitud` |
-| `ButtonCanvas2` | `btnCancelar` |
-| `Label2_4` | `lblTituloPrincipal` |
-| `Rectangle_Salida` | `rectSalida` |
+| `ButtonCanvas1` | `btnSubmitRequest` |
+| `ButtonCanvas2` | `btnCancel` |
+| `Label2_4` | `lblMainTitle` |
+| `Rectangle_Salida` | `rectExit` |
 | `Rectangle_Prof_Vis` | `rectProfVis` |
-| `Profesores_Visitantes_Form` | `frmProfesoresVisitantes` |
-| `Nombre_DataCard1` | `dcrNombre` |
-| `Correo_DataCard1` | `dcrCorreo` |
+| `Profesores_Visitantes_Form` | `frmVisitingProfessors` |
+| `Nombre_DataCard1` | `dcrName` |
+| `Correo_DataCard1` | `dcrEmail` |
 
-> El plan de acción consiste en aplicar este estándar en todos los objetos durante los siguientes sprints, asegurando **consistencia completa** en la nomenclatura.
-
-## Análisis estático de código
-
-El equipo no utilizó de manera formal herramientas de análisis estático durante el Sprint 1. 
-La validación de calidad se realizó principalmente a través de **pruebas manuales dentro de PowerApps**.
-
-- **Limitaciones:**
-  
-  - No se configuró App Checker ni otra herramienta automática.
-  - Las validaciones se centraron en el correcto funcionamiento de las pantallas y formularios implementados.
-- **Plan de mejora:**
-  
-  - Incorporar el uso de **PowerApps App Checker** en los próximos sprints para reforzar aspectos de rendimiento, accesibilidad y buenas prácticas.
-  - Documentar la configuración aplicada y los hallazgos en la Wiki.
+> The action plan is to apply this standard to all objects during the following sprints, ensuring **full consistency** in naming.  
 
 ---
 
-# Extras
-➢ El proyecto aún no cuenta con una estrategia de *branching* en GitHub, dado que el desarrollo se concentró en PowerApps y el repositorio se empleó únicamente como medio de almacenamiento y respaldo de los archivos de la aplicación.
+## Static Code Analysis  
 
-➢ *Tener un pipeline de integración continua que automatice el proceso de
-calidad. Conectar dicho pipeline con el repositorio de código, y bloquear la
-fusión de un pull request hasta que el pipeline este “green” y tenga un
-approval (aprobado) de revisión de pares.*  
+The team did not formally use static analysis tools during Sprint 1.  
+Quality validation was mainly carried out through **manual testing within PowerApps**.  
 
-➢ La seguridad del sistema se fortaleció mediante la integración con **SharePoint**, que permite control de acceso según credenciales institucionales.
+- **Limitations:**  
+  - App Checker or other automatic tools were not configured.  
+  - Validations focused on the correct functioning of the implemented screens and forms.  
+
+- **Improvement Plan:**  
+  - Incorporate **PowerApps App Checker** in upcoming sprints to reinforce aspects such as performance, accessibility, and best practices.  
+  - Document the applied configuration and findings in the Wiki.  
+
+---
+
+# Extras  
+
+➢ The project still does not have a GitHub *branching* strategy, since development was concentrated in PowerApps and the repository was used solely as a storage and backup medium for application files.  
+
+➢ *Have a continuous integration pipeline to automate the quality process. Connect this pipeline with the code repository, and block a pull request merge until the pipeline is “green” and has peer review approval.*  
+
+➢ System security was strengthened through integration with **SharePoint**, which allows access control based on institutional credentials.  
