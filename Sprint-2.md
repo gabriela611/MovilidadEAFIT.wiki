@@ -1,64 +1,102 @@
 # Sprint 2  
 [Business Plan](https://github.com/gabriela611/MovilidadEAFIT/wiki/Business-Plan-Scheme)  
 
-# Desarrollo de código Sprint 2  
+# Sprint 2 Code Development  
 
-### Cumplimiento funcional  
-Durante el Sprint 2 se implementó la funcionalidad de **generar reportes en formato CSV**, permitiendo exportar la información almacenada en el sistema para su análisis externo.  
+### Functional Compliance  
+During Sprint 2, the **CSV report generation** feature was implemented, allowing users to export data stored in the system for external analysis.  
 
-- Las historias de usuario relacionadas con la exportación de datos fueron parcialmente implementadas, alcanzando la generación correcta de archivos CSV.  
-- La exportación a Excel permanece pendiente por limitaciones técnicas en PowerApps y se reprogramó para el Sprint 3.  
+- The user stories related to data export were partially implemented, achieving correct generation of CSV files.  
+- Excel export remains pending due to technical limitations in PowerApps and has been rescheduled for Sprint 3.  
 
-### Gestión técnica del desarrollo  
-- El desarrollo se realizó completamente en **PowerApps**, manteniendo la conexión con **SharePoint** como repositorio de datos.  
-- Se utilizó **GitHub** únicamente como medio de respaldo y control de versiones de los archivos exportados de la aplicación.  
-- No se aplicó estrategia de *branching* debido a que el flujo de trabajo continúa centralizado dentro de PowerApps.  
+### Technical Development Management  
+- Development was carried out entirely in **PowerApps**, maintaining the connection with **SharePoint** as the data repository.  
+- **GitHub** was used solely as a backup and version control repository for exported application files.  
+- No *branching* strategy was applied, as the workflow remains centralized within PowerApps.  
 
 ---
 
-# Pruebas automáticas de software  
+# Automated Software Testing  
 
-Se definió una estrategia de validación enfocada en garantizar la calidad de las funcionalidades nuevas y la estabilidad de las ya existentes.  
-Aunque las pruebas automáticas completas aún no se implementan, se documentaron los escenarios principales y los resultados obtenidos en pruebas manuales.  
+A validation strategy was defined to ensure the quality of new features and the stability of existing ones.  
+Although full automated testing has not yet been implemented, the main scenarios and manual test results were documented.  
 
-## Cobertura de pruebas  
+## Test Coverage  
 
-| **Funcionalidad** | **Tipo de prueba** | **Justificación** | 
+| **Functionality** | **Test Type** | **Justification** | 
 | --- | --- | --- | 
-| Generación de reporte CSV | Escenario / Integración | El archivo CSV debe contener todos los registros válidos sin errores de formato. | 
-| Validación de campos antes de exportar | Unitaria | Solo deben exportarse registros completos y válidos. |
-| Exportación con lista vacía | Escenario límite | No debe generarse archivo; mostrar mensaje al usuario. | 
-| Codificación de caracteres especiales | Unitaria | El CSV debe conservar tildes y caracteres especiales. | 
+| CSV report generation | Scenario / Integration | The CSV file must contain all valid records without formatting errors. | 
+| Field validation before export | Unit | Only complete and valid records should be exported. |
+| Export with empty list | Edge Case | No file should be generated; a user message must be displayed. | 
+| Special character encoding | Unit | The CSV must preserve accents and special characters. | 
 
-### Plan de mejora  
-- Implementar pruebas automáticas con **Power Automate** o **PowerFx**.  
-- Incorporar validaciones automáticas tras cada despliegue en PowerApps.  
-- Mantener un registro de *coverage* y resultados en el repositorio de GitHub. 
+### Evidence of Automated Testing  
 
----
+During the validation process, automated tests were executed in **Power Automate**, verifying the proper functioning of the flow responsible for generating and storing reports in CSV format.  
 
-# Protocolo de pruebas de usabilidad  
+#### 1. Execution History  
 
-Durante el Sprint 2 se diseñó el protocolo de pruebas de usabilidad que se ejecutará en el **Sprint 3**.  
-Este protocolo busca evaluar la claridad de la interfaz, la facilidad para generar reportes y la comprensión general del flujo de la aplicación.  
+Displays various flow executions with **successful**, **canceled**, and **failed** results, used to validate different scenarios.  
 
-## Protocolo  
-
-| **Aspecto** | **Preguntas guía** |
+| Recent Runs | Previous Runs |
 | --- | --- |
-| **Tareas** | • ¿Las tareas están redactadas de forma comprensible?<br>• ¿Representan objetivos reales del usuario final? |
-| **Hipótesis y preguntas** | • ¿Las hipótesis se formulan con base en supuestos previos del diseño?<br>• ¿Las preguntas de investigación están alineadas con las tareas?<br>• ¿Los criterios de evaluación son medibles (p. ej. tiempo, tasa de éxito, errores, satisfacción)? |
-| **Métricas propuestas** | • Tiempo promedio para generar un reporte.<br>• Porcentaje de usuarios que completan la tarea sin ayuda.<br>• Nivel de satisfacción (escala 1–5). |
+| ![recent](https://github.com/user-attachments/assets/d91b6371-b53e-40f4-8036-f23ad373e7fc) | ![2weeksago](https://github.com/user-attachments/assets/52996568-adf6-49e1-9b08-47aea2c073b9) |  
 
-### Plan de acción  
-- Definir los perfiles de usuario que participarán en las pruebas de usabilidad.  
-- Redactar las tareas que se asignarán durante la sesión de prueba.  
-- Establecer los criterios de evaluación y métricas (por ejemplo, tiempo promedio de ejecución o porcentaje de éxito).  
+#### 2. Automation Flow  
+
+Represents the overall structure of the Power Automate flow, responsible for:  
+
+1. Retrieving items from SharePoint.  
+2. Selecting the required fields.  
+3. Creating a CSV table.  
+4. Automatically generating and saving the file.  
+
+![AutomationFlow](https://github.com/user-attachments/assets/e1cb40c4-92fc-4cdc-b8cd-0121a610d086)  
+
+#### 3. Successful Flow Execution  
+
+Shows a complete run where all actions were successfully executed, confirming that the process works correctly.  
+
+![FullFlow](https://github.com/user-attachments/assets/850cc513-3b26-400e-8b1a-0f42be574528)  
+
+#### 4. Controlled Error Execution  
+
+Demonstrates exception handling during the **“Update a row”** action, where Power Automate displays a *NotFound* error.  
+This helped validate the flow’s behavior when encountering missing or modified data.  
+
+![ErrorControl](https://github.com/user-attachments/assets/a60eebbd-1cb9-41e1-ae18-b7edcddf6f6e)  
+
+> *These evidences support the technical validation of the automated flow and the partial fulfillment of the export functionality implemented during Sprint 2.*  
+
+### Improvement Plan  
+- Implement automated tests using **Power Automate** or **PowerFx**.  
+- Add automatic validations after each PowerApps deployment.  
+- Maintain a *coverage* and results record in the GitHub repository.  
 
 ---
 
-# Conclusiones del Sprint 2  
-- Se completó la funcionalidad de **exportar datos en CSV**, cumpliendo parcialmente el objetivo del sprint.  
-- Se documentó el **plan de pruebas de usabilidad**, que será ejecutado en el siguiente ciclo.  
-- Se propuso la **estrategia inicial de pruebas automáticas**, priorizando la verificación de integridad de los reportes.  
-- El backlog se actualizó con las tareas pendientes para Sprint 3, principalmente la exportación a Excel y el fortalecimiento de las pruebas automatizadas.  
+# Usability Testing Protocol  
+
+During Sprint 2, the usability testing protocol was designed and will be executed in **Sprint 3**.  
+This protocol aims to evaluate the clarity of the interface, the ease of generating reports, and the overall understanding of the application workflow.  
+
+## Protocol  
+
+| **Aspect** | **Guiding Questions** |
+| --- | --- |
+| **Tasks** | • Are the tasks clearly written?<br>• Do they represent real goals of the end user? |
+| **Hypotheses and Questions** | • Are the hypotheses formulated based on prior design assumptions?<br>• Are the research questions aligned with the tasks?<br>• Are the evaluation criteria measurable (e.g., time, success rate, errors, satisfaction)? |
+| **Proposed Metrics** | • Average time to generate a report.<br>• Percentage of users completing the task without assistance.<br>• Satisfaction level (scale 1–5). |  
+
+### Action Plan  
+- Define user profiles that will participate in the usability tests.  
+- Draft the tasks to be assigned during the test session.  
+- Establish evaluation criteria and metrics (e.g., average execution time or success rate).  
+
+---
+
+# Sprint 2 Conclusions  
+- The **CSV data export** functionality was completed, partially meeting the sprint objective.  
+- The **usability testing plan** was documented and will be executed in the next cycle.  
+- The **initial automated testing strategy** was proposed, prioritizing report integrity verification.  
+- The backlog was updated with pending Sprint 3 tasks, mainly Excel export and strengthening of automated tests.  
