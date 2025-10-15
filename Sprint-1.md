@@ -1,6 +1,6 @@
 # Sprint 1
 
-[Business Plan](https://github.com/gabriela611/MovilidadEAFIT/wiki/Esquema-del-plan-de-negocio)   
+[Business Plan](https://github.com/gabriela611/MovilidadEAFIT/wiki/Business-Plan-Scheme)   
 
 # Code Development  
 Associated deliverable: A minimum viable product (MVP) containing the planned solution features for Sprint 1 in the repository.  
