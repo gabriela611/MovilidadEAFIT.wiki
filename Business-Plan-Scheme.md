@@ -1,5 +1,7 @@
 # First Version of the Business Plan  
-## 1. Executive Summary  
+
+## 1. Executive Summary 
+ 
 ### Business Description  
 The solution consists of a digital platform developed within the Microsoft 365 ecosystem (PowerApps, SharePoint), focused on managing employee mobility and attendance in educational institutions and large corporations. It enables information intake, report generation, and request management in a centralized and user-friendly environment.  
 The value proposition lies in consolidating diverse information sources into a single space, with scalability, adaptability, and no additional cost for users.   
@@ -114,3 +116,118 @@ Scaling to a real client.
 Human: PowerApps developers, Microsoft 365 consultants, technical support.  
 
 Technological: Microsoft 365 licenses, database access, backup servers.  
+
+# Second Version of the Business Plan  
+
+## 6. Marketing and Sales Strategy
+
+The marketing strategy focuses on positioning the platform as a **reliable and accessible institutional solution** within the Microsoft 365 ecosystem, leveraging digital channels and professional networks.
+
+**Target audience:**
+
+- Educational institutions requiring mobility and attendance control systems.
+  
+- Companies using Microsoft 365 that need an internal management solution.
+  
+
+**Promotion channels:**
+
+- Dissemination through academic and business communities (digital transformation events, innovation forums).
+  
+- Direct contact with mobility, welfare, and HR directors.
+  
+- Institutional presentations at EAFIT and partner universities.
+  
+- Professional networks such as LinkedIn, using the founders’ profiles.
+  
+
+**Value proposition in marketing:**
+
+- Full integration with tools already familiar to organizations (Microsoft 365).
+  
+- Fast implementation and no additional licensing costs.
+  
+- Simple, intuitive interface adaptable to institutional contexts.
+  
+
+**Sales strategy:**
+
+- Business-to-Business (B2B) model.
+  
+- Initial stage: adoption by EAFIT University as a pilot client.
+  
+- Next stage: expansion to other universities and corporations.
+  
+- Offer customized versions based on organization size and needs.
+  
+
+---
+
+## 7. Financial Plan
+
+### Pre-Operation Budget
+
+| Category | Own (team contribution) | Other sources | Total |
+| --- | --- | --- | --- |
+| Personnel (development, design, support) | $0 (team hours) | —   | $0  |
+| Equipment | $0 (personal hardware) | —   | $0  |
+| Software | Included in institutional Microsoft 365 licenses | —   | $0  |
+| Materials | $0  | —   | $0  |
+| Technical services | —   | —   | $—  |
+| Publications and outreach | $—  | —   | $—  |
+| **Total** |     |     | **$—** |
+
+---
+
+### Operational Budget
+
+**Fixed costs:**
+
+| Category | Estimated monthly cost |
+| --- | --- |
+| Microsoft 365 licenses (covered by institution) | $0  |
+| Maintenance and technical support | $—  |
+| Backup and hosting services | $—  |
+
+**Variable costs:**
+
+| Category | Estimated cost per client |
+| --- | --- |
+| Technical implementation support | $—  |
+| Customer assistance | $—  |
+
+---
+
+### Products or Services Offered and Estimated Value per Client
+
+| Product / Service | Estimated value per client |
+| --- | --- |
+| Initial system implementation | $—  |
+| Administrative staff training | $—  |
+| Annual maintenance and updates | $—  |
+
+---
+
+### First-Year Projection
+
+| Month | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  | 11  | 12  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Estimated clients | 1   | 1   | 2   | 2   | 3   | 3   | 4   | 5   | 5   | 6   | 6   | 7   |
+| Income ($) | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   |
+| Expenses ($) | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   |
+| Balance ($) | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   |
+
+---
+
+### Balance and Break-Even Point
+
+The project aims to reach its break-even point **within the first year of operation**, once at least **five institutional instances** of the system are implemented.  
+Break-even is projected when income from maintenance and technical services equals the monthly operating and development costs.
+
+**Financial structure overview:**
+
+- No initial debt expected.
+  
+- Funding based on team resources and institutional support.
+  
+- Positive ratio between operational costs and revenue per client ensures financial sustainability.
