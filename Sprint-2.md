@@ -1,5 +1,5 @@
 # Sprint 2  
-[Business Plan](https://github.com/gabriela611/MovilidadEAFIT/wiki/Esquema-del-plan-de-negocio)  
+[Business Plan](https://github.com/gabriela611/MovilidadEAFIT/wiki/Business-Plan-Scheme)  
 
 # Desarrollo de código Sprint 2  
 
