@@ -169,13 +169,14 @@ The marketing strategy focuses on positioning the platform as a **reliable and a
 
 | Category | Own (team contribution) | Other sources | Total |
 | --- | --- | --- | --- |
-| Personnel (development, design, support) | $0 (team hours) | —   | $0  |
-| Equipment | $0 (personal hardware) | —   | $0  |
-| Software | Included in institutional Microsoft 365 licenses | —   | $0  |
-| Materials | $0  | —   | $0  |
-| Technical services | —   | —   | $—  |
-| Publications and outreach | $—  | —   | $—  |
-| **Total** |     |     | **$—** |
+| Personnel (development, design, support) | $0 (covered by institutional/student work) | — | $0 |
+| Equipment | $0 (institutional and personal hardware) | — | $0 |
+| Software | Included in institutional Microsoft 365 licenses | — | $0 |
+| Materials | $50 (for presentations, testing, documentation) | — | $50 |
+| Technical services | $0 (no external services required) | — | $0 |
+| Publications and outreach | $100 (internal university promotion) | — | $100 |
+| **Total** | **$150** | — | **$150** |
+
 
 ---
 
@@ -185,16 +186,20 @@ The marketing strategy focuses on positioning the platform as a **reliable and a
 
 | Category | Estimated monthly cost |
 | --- | --- |
-| Microsoft 365 licenses (covered by institution) | $0  |
-| Maintenance and technical support | $—  |
-| Backup and hosting services | $—  |
+| Microsoft 365 licenses (covered by institution) | $0 |
+| Maintenance and technical support personnel | $40 |
+| Backup, hosting, and monitoring services | $25 |
+| Communication and coordination | $10 |
+| **Total Fixed Monthly Costs** | **$75** |
 
 **Variable costs:**
 
 | Category | Estimated cost per client |
 | --- | --- |
-| Technical implementation support | $—  |
-| Customer assistance | $—  |
+| Technical implementation support (onboarding, data setup) | $20 |
+| Customer assistance and incident handling | $10 |
+| Custom feature requests and adjustments | $15 |
+| **Total Variable per Client** | **$45** |
 
 ---
 
@@ -202,21 +207,21 @@ The marketing strategy focuses on positioning the platform as a **reliable and a
 
 | Product / Service | Estimated value per client |
 | --- | --- |
-| Initial system implementation | $—  |
-| Administrative staff training | $—  |
-| Annual maintenance and updates | $—  |
+| Initial system implementation and configuration | $80 |
+| Administrative staff training | $50 |
+| Annual maintenance and updates | $70 |
+| Technical support and assistance | $50 |
+| **Total Estimated Annual Value per Client** | **$250** |
 
 ---
+### First Year Proyection
 
-### First-Year Projection
-
-| Month | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  | 11  | 12  |
+| Month | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Estimated clients | 1   | 1   | 2   | 2   | 3   | 3   | 4   | 5   | 5   | 6   | 6   | 7   |
-| Income ($) | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   |
-| Expenses ($) | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   |
-| Balance ($) | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   | —   |
-
+| **Estimated clients** | 1 | 1 | 2 | 2 | 3 | 3 | 4 | 5 | 5 | 6 | 6 | 7 |
+| **Income ($)** | 150 | 150 | 300 | 300 | 450 | 450 | 600 | 750 | 750 | 900 | 900 | 1050 |
+| **Expenses ($)** | 120 | 120 | 165 | 165 | 210 | 210 | 255 | 300 | 300 | 345 | 345 | 390 |
+| **Balance ($)** | 30 | 30 | 135 | 135 | 240 | 240 | 345 | 450 | 450 | 555 | 555 | 660 |
 ---
 
 ### Balance and Break-Even Point
