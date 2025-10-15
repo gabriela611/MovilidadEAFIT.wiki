@@ -23,7 +23,7 @@ Aunque las pruebas automáticas completas aún no se implementan, se documentaro
 
 ## Cobertura de pruebas  
 
-| **Funcionalidad** | **Tipo de prueba** | **Resultado esperado** | 
+| **Funcionalidad** | **Tipo de prueba** | **Justificación** | 
 | --- | --- | --- | 
 | Generación de reporte CSV | Escenario / Integración | El archivo CSV debe contener todos los registros válidos sin errores de formato. | 
 | Validación de campos antes de exportar | Unitaria | Solo deben exportarse registros completos y válidos. |
