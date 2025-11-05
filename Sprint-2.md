@@ -77,21 +77,57 @@ This helped validate the flow’s behavior when encountering missing or modified
 
 # Usability Testing Protocol  
 
-During Sprint 2, the usability testing protocol was designed and will be executed in **Sprint 3**.  
-This protocol aims to evaluate the clarity of the interface, the ease of generating reports, and the overall understanding of the application workflow.  
+## 1. Objective  
+Define a formal usability testing protocol for the *Movilidad EAFIT* application, in order to evaluate in the next sprint the ease of use, interface clarity, and efficiency in completing tasks within the request workflow.  
+The protocol focuses on analyzing how different user roles (**Administrator**, **Assistant**, and **Requester**) interact with the system and whether they intuitively understand the available actions for each profile.
 
-## Protocol  
+## 2. Participants  
+| **Role** | **Participant Description** | **Expected Quantity** |
+| --- | --- | --- |
+| Administrator | Responsible for overall management and request validation. | 1 |
+| Assistant | Supports request review and report management. | 1 |
+| Requester | Creates and reviews their own requests. | 1–2 |
 
-| **Aspect** | **Guiding Questions** |
-| --- | --- |
-| **Tasks** | • Are the tasks clearly written?<br>• Do they represent real goals of the end user? |
-| **Hypotheses and Questions** | • Are the hypotheses formulated based on prior design assumptions?<br>• Are the research questions aligned with the tasks?<br>• Are the evaluation criteria measurable (e.g., time, success rate, errors, satisfaction)? |
-| **Proposed Metrics** | • Average time to generate a report.<br>• Percentage of users completing the task without assistance.<br>• Satisfaction level (scale 1–5). |  
+Participants will be selected to represent the main usage scenarios of the application.
 
-### Action Plan  
-- Define user profiles that will participate in the usability tests.  
-- Draft the tasks to be assigned during the test session.  
-- Establish evaluation criteria and metrics (e.g., average execution time or success rate).  
+## 3. Procedure  
+
+### 3.1. Test Environment  
+Tests will be conducted directly in the **Power Apps** environment, connected to **SharePoint** as the data source.  
+Each user will access the application with their assigned role, viewing only the features permitted for their profile.
+
+### 3.2. Defined Tasks  
+| **Task** | **Description** | **Success Criteria** |
+| --- | --- | --- |
+| T1 | Create a new request from the form. | The request is saved correctly and appears in the list. |
+| T2 | Edit a pending request. | Data is updated without errors or loss of information. |
+| T3 | Review the status of personal requests. | The user correctly identifies the status of each request. |
+| T4 | View assigned requests (Assistant only). | Records assigned to the role are displayed without permission errors. |
+| T5 | Verify restricted access by role. | Users cannot access unauthorized modules. |
+
+## 4. Data Collection Instruments  
+
+- **Direct observation:** record of user performance, response times, and common errors during testing.  
+- **Post-test survey:**  
+  - How easy was it to find the option you needed?  
+  - Was anything confusing in the interface?  
+  - Do you think the system responds quickly to your actions?  
+- **Structured log:** table summarizing times, errors, and user feedback.
+
+## 5. Proposed Metrics  
+
+| **Metric** | **Description** | **Unit of Measurement** |
+| --- | --- | --- |
+| Average task time | Average time to complete each task. | Seconds |
+| Task success rate | Percentage of users who complete the task without help. | % |
+| Detected errors | Number of functional or interaction errors per task. | Count |
+| Satisfaction level | User evaluation on a 1–5 scale. | Average |
+
+## 6. Execution Plan (Sprint 3)  
+- Select participants and schedule test sessions.  
+- Execute the defined tasks in the functional Power Apps environment.  
+- Gather observations, metrics, and user feedback.  
+- Analyze results and document findings in the Sprint 3 Wiki.
 
 ---
 
