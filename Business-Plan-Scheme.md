@@ -117,6 +117,7 @@ Human: PowerApps developers, Microsoft 365 consultants, technical support.
 
 Technological: Microsoft 365 licenses, database access, backup servers.  
 
+---
 # Second Version of the Business Plan  
 
 ## 6. Marketing and Sales Strategy
@@ -236,3 +237,60 @@ Break-even is projected when income from maintenance and technical services equa
 - Funding based on team resources and institutional support.
   
 - Positive ratio between operational costs and revenue per client ensures financial sustainability.
+
+---
+# Third Version of the Business Plan  
+
+## 8. Risks and Contingencies
+
+The project’s success depends on both technical and organizational factors. Identifying and anticipating possible risks allows the team to define mitigation strategies and ensure continuity.
+
+### Main Risks
+
+| Risk Type | Description | Probability | Impact | Mitigation Strategy |
+| --- | --- | --- | --- | --- |
+| **Technological dependency** | Dependence on the Microsoft 365 ecosystem for hosting, integration, and updates. | Medium | High | Maintain backup copies and version control; establish migration plans toward alternative environments if required. |
+| **User adoption resistance** | Staff and users may resist adopting new digital workflows. | Medium | Medium | Conduct training sessions and communicate benefits clearly; design intuitive user interfaces. |
+| **Data management and privacy** | Risks associated with handling institutional or personal information. | Low | High | Apply Microsoft’s security and compliance features; follow institutional data governance policies. |
+| **System maintenance** | Lack of continuous updates or technical support could affect reliability. | Medium | Medium | Define periodic maintenance schedules and assign responsible personnel. |
+| **Scalability challenges** | Increased user demand may require adjustments in data storage and performance. | Low | Medium | Implement modular design and monitor system performance to ensure scalability. |
+| **Financial sustainability** | Lower-than-expected client adoption could affect cash flow. | Medium | Medium | Diversify the target market and prioritize early institutional clients (EAFIT, partner universities). |
+| **Operational risks** | Unexpected staff turnover or lack of technical expertise. | Low | Medium | Document all processes and maintain a shared knowledge base within the team. |
+| **Regulatory changes** | Modifications in institutional or data protection policies that affect platform management. | Low | Medium | Stay updated on legal requirements and adjust internal procedures accordingly. |
+
+### Contingency Plan
+
+In case of technical issues or service interruptions, the team will:
+
+- Activate data recovery procedures using SharePoint and OneDrive backups.
+  
+- Communicate promptly with client institutions regarding status and resolution time.
+  
+- Deploy a temporary offline form system for mobility requests while restoring the main service.
+  
+- Reallocate roles within the development team to ensure minimal disruption.
+  
+
+Through this proactive approach, the project minimizes operational risks and ensures long-term stability for client institutions.
+
+## 9. Conclusion – Project Viability
+
+The project shows solid technical and operational feasibility, with an economic outlook that becomes increasingly favorable as adoption grows.
+
+### Technical Viability
+
+The platform leverages the Microsoft 365 ecosystem, ensuring high integration, reliability, and security with minimal infrastructure investment. The technical risks are low, and the development team has the skills to maintain and expand the solution as new requirements emerge.
+
+### Economic Viability
+
+At a small scale (institutional or pilot use), the project remains sustainable thanks to minimal fixed costs and the absence of additional licensing expenses. 
+While initial profit margins may be modest, the model becomes financially attractive when implemented in multiple organizations, as the main effort lies in the initial configuration and not in recurring expenses. 
+Therefore, profitability depends primarily on scaling the client base rather than high individual pricing.
+
+### Operational Viability
+
+Operationally, the project is well supported by the development team’s expertise and EAFIT University’s institutional backing. Processes for maintenance, user support, and continuous improvement are already established, reducing long-term risks.
+
+### Final Assessment
+
+In summary, the project is technically and operationally feasible, and economically sustainable with moderate growth. Its potential lies in scalability and its alignment with current institutional needs for digital transformation. With proper promotion and adoption strategies, it can evolve into a profitable and impactful solution in the education and corporate sectors.
