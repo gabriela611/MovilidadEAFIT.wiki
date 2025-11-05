@@ -119,14 +119,15 @@ The **User Manual** contains detailed instructions for each role (Administrator,
 
 # Application Deployment
 
-The application is implemented within the institutional environment of **PowerApps (Microsoft 365 EAFIT)**.
+The application is currently hosted within the institutional **PowerApps (Microsoft 365 EAFIT)** environment, but it has **not yet been officially deployed** to end users.
 
 - **Platform:** PowerApps
 - **Data source:** SharePoint Online
-- **Access:** restricted to institutional accounts
-- **Status:** internal deployment (not externally published)
+- **Access:** limited to development and testing accounts
+- **Status:** internal testing phase (not publicly released)
+  
 
-In future iterations, **general sharing** will be enabled through PowerApps Environment Sharing, allowing controlled access for end users.
+In future iterations, the application will be prepared for **official deployment and general sharing** through PowerApps Environment Sharing, allowing controlled access for final users.
 
 ---
 
