@@ -113,7 +113,7 @@ Ensure **consistency, speed, and repeatability** in the validation of critical p
 
 The **User Manual** contains detailed instructions for each role (Administrator, Assistant, and Applicant).
 
-📄 [Access the User Manual (Google Drive)](LINK_HERE)
+📄 [Access the User Manual (Google Drive)](https://docs.google.com/document/d/17MXDBsZTdP3cnlHZJAKiDUwjQmWkB_uEXh5vXmHtuT0/edit?usp=sharing)
 
 ---
 
@@ -136,5 +136,5 @@ In future iterations, the application will be prepared for **official deployment
 - Key functionalities of the request flow were completed, including form editing, role management, and notifications.
 - Functional and automated tests confirmed the system’s stability.
 - Usability testing validated the interface’s clarity and ease of use.
-- The **usability testing protocol**—which had not been defined during Sprint 2—was formally established in this sprint and is documented on the Sprint 2 page.
+- The **usability testing protocol** (which had not been defined during Sprint 2) was formally established in this sprint and is documented on the Sprint 2 page.
 - The project continues to move toward its final deployment and documentation phase.
